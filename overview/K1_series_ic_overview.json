@@ -10,14 +10,15 @@
     "Category": "",
     "Description": "",
     "Description_JP": "",
-    "Rarity": "",
+    "Rarity": "Rare",
     "Units": null,
     "Pins": null,
     "CompatiblePartNumbers": [
       "74x50"
     ],
     "CompatibilityNotes": "装置技術資料の印刷29頁、表8に旧表記と後継表記の対応がある。後継表記の資料を旧刻印へ適用する際は、外形と端子を個別に確認する。",
-    "Verified": false
+    "Verified": false,
+    "ReferenceFunction": "拡張可能な積和反転ゲート"
   },
   {
     "PartNumber": "К131ЛР3",
@@ -28,14 +29,47 @@
     "Category": "",
     "Description": "",
     "Description_JP": "",
-    "Rarity": "",
+    "Rarity": "Rare",
     "Units": null,
     "Pins": null,
     "CompatiblePartNumbers": [
       "74x53"
     ],
     "CompatibilityNotes": "既存の照合記録は 74H53 との対応に限定している。標準 7453 と同じ配線を前提にしない。",
-    "Verified": false
+    "Verified": false,
+    "ReferenceFunction": "積和反転ゲート"
+  },
+  {
+    "PartNumber": "К155АГ1",
+    "LatinPartNumber": "K155AG1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [],
+    "CompatibilityNotes": "74121 の機能と比較する。74 系マスターに 74x121 がないため相互リンクは保留。",
+    "Verified": false,
+    "ReferenceFunction": "単安定マルチバイブレータ"
+  },
+  {
+    "PartNumber": "К155АГ3",
+    "LatinPartNumber": "K155AG3",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x123"
+    ],
+    "CompatibilityNotes": "74123 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "再トリガ可能な単安定マルチバイブレータ"
   },
   {
     "PartNumber": "К155ИД1",
@@ -46,13 +80,1368 @@
     "Category": "",
     "Description": "",
     "Description_JP": "",
-    "Rarity": "",
+    "Rarity": "Rare",
     "Units": null,
     "Pins": null,
     "CompatiblePartNumbers": [
       "74x141"
     ],
     "CompatibilityNotes": "旧管理番号の 1D1 は検索用に保存する。ラテン表記は ID1。実装条件は製品ごとに照合する。",
-    "Verified": false
+    "Verified": false,
+    "ReferenceFunction": "BCDデコーダ・ニキシー管ドライバ"
+  },
+  {
+    "PartNumber": "К155ИД3",
+    "LatinPartNumber": "K155ID3",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x154"
+    ],
+    "CompatibilityNotes": "74154 の機能と比較する。同じ出品にある К155ИД10 は BCD デコーダ。両者の出力数が異なる。",
+    "Verified": false,
+    "ReferenceFunction": "4→16デコーダ"
+  },
+  {
+    "PartNumber": "К155ИД10",
+    "LatinPartNumber": "K155ID10",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x145"
+    ],
+    "CompatibilityNotes": "74145 の機能と比較する。販売欄の SN74154N は採用しない。Интеграл の対照表は ИД10 を SN74145、ИД3 を SN74154 と区別する。",
+    "Verified": false,
+    "ReferenceFunction": "BCD→10進デコーダ"
+  },
+  {
+    "PartNumber": "К155ИЕ2",
+    "LatinPartNumber": "K155IE2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x90"
+    ],
+    "CompatibilityNotes": "7490 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "10進カウンタ"
+  },
+  {
+    "PartNumber": "К155ИЕ4",
+    "LatinPartNumber": "K155IE4",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x92"
+    ],
+    "CompatibilityNotes": "7492 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "12分周カウンタ"
+  },
+  {
+    "PartNumber": "К155ИЕ5",
+    "LatinPartNumber": "K155IE5",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x93"
+    ],
+    "CompatibilityNotes": "7493 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2進カウンタ"
+  },
+  {
+    "PartNumber": "К155ИЕ6",
+    "LatinPartNumber": "K155IE6",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x192"
+    ],
+    "CompatibilityNotes": "74192 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "可逆10進カウンタ"
+  },
+  {
+    "PartNumber": "К155ИЕ7",
+    "LatinPartNumber": "K155IE7",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x193"
+    ],
+    "CompatibilityNotes": "74193 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "可逆2進カウンタ"
+  },
+  {
+    "PartNumber": "К155ИЕ8",
+    "LatinPartNumber": "K155IE8",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x97"
+    ],
+    "CompatibilityNotes": "7497 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "レートマルチプライヤ"
+  },
+  {
+    "PartNumber": "К155ИЕ9",
+    "LatinPartNumber": "K155IE9",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x160"
+    ],
+    "CompatibilityNotes": "74160 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "同期10進カウンタ"
+  },
+  {
+    "PartNumber": "К155ИМ3",
+    "LatinPartNumber": "K155IM3",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x83"
+    ],
+    "CompatibilityNotes": "7483 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "4ビット加算器"
+  },
+  {
+    "PartNumber": "К155ИП2",
+    "LatinPartNumber": "K155IP2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x180"
+    ],
+    "CompatibilityNotes": "74180 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "パリティ生成・検査"
+  },
+  {
+    "PartNumber": "К155ИР1",
+    "LatinPartNumber": "K155IR1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x95"
+    ],
+    "CompatibilityNotes": "7495 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "シフトレジスタ"
+  },
+  {
+    "PartNumber": "К155ИР13",
+    "LatinPartNumber": "K155IR13",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x198"
+    ],
+    "CompatibilityNotes": "74198 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "双方向シフトレジスタ"
+  },
+  {
+    "PartNumber": "К155КП1",
+    "LatinPartNumber": "K155KP1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [],
+    "CompatibilityNotes": "74150 の機能と比較する。74 系マスターに 74x150 がないため相互リンクは保留。",
+    "Verified": false,
+    "ReferenceFunction": "16入力マルチプレクサ"
+  },
+  {
+    "PartNumber": "К155КП2",
+    "LatinPartNumber": "K155KP2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x153"
+    ],
+    "CompatibilityNotes": "74153 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "4入力マルチプレクサ"
+  },
+  {
+    "PartNumber": "К155КП5",
+    "LatinPartNumber": "K155KP5",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [],
+    "CompatibilityNotes": "74152 の機能と比較する。74 系マスターに 74x152 がないため相互リンクは保留。",
+    "Verified": false,
+    "ReferenceFunction": "8入力マルチプレクサ"
+  },
+  {
+    "PartNumber": "К155КП7",
+    "LatinPartNumber": "K155KP7",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x151"
+    ],
+    "CompatibilityNotes": "74151 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "8入力マルチプレクサ"
+  },
+  {
+    "PartNumber": "К155ЛА1",
+    "LatinPartNumber": "K155LA1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "CompatibilityNotes": "7420 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "4入力NAND"
+  },
+  {
+    "PartNumber": "К155ЛА2",
+    "LatinPartNumber": "K155LA2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x30"
+    ],
+    "CompatibilityNotes": "7430 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "8入力NAND"
+  },
+  {
+    "PartNumber": "К155ЛА3",
+    "LatinPartNumber": "K155LA3",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "CompatibilityNotes": "7400 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2入力NAND"
+  },
+  {
+    "PartNumber": "К155ЛА4",
+    "LatinPartNumber": "K155LA4",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "CompatibilityNotes": "7410 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "3入力NAND"
+  },
+  {
+    "PartNumber": "К155ЛА6",
+    "LatinPartNumber": "K155LA6",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x40"
+    ],
+    "CompatibilityNotes": "7440 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "4入力NANDバッファ"
+  },
+  {
+    "PartNumber": "К155ЛА7",
+    "LatinPartNumber": "K155LA7",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [],
+    "CompatibilityNotes": "7422 の機能と比較する。74 系マスターに 74x22 がないため相互リンクは保留。",
+    "Verified": false,
+    "ReferenceFunction": "4入力NAND（オープンコレクタ）"
+  },
+  {
+    "PartNumber": "К155ЛА8",
+    "LatinPartNumber": "K155LA8",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x01"
+    ],
+    "CompatibilityNotes": "7401 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2入力NAND（オープンコレクタ）"
+  },
+  {
+    "PartNumber": "К155ЛА9",
+    "LatinPartNumber": "K155LA9",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "CompatibilityNotes": "7403 の機能と比較する。QRZ と出品に対応がある。Микросхемы の К155 欄は空白で、К555ЛА9 との混同にも注意。刻印の確認まで査定保留。",
+    "Verified": false,
+    "ReferenceFunction": "2入力NAND（オープンコレクタ）"
+  },
+  {
+    "PartNumber": "К155ЛА10",
+    "LatinPartNumber": "K155LA10",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x12"
+    ],
+    "CompatibilityNotes": "7412 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "3入力NAND（オープンコレクタ）"
+  },
+  {
+    "PartNumber": "К155ЛА11",
+    "LatinPartNumber": "K155LA11",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x26"
+    ],
+    "CompatibilityNotes": "7426 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2入力NANDドライバ"
+  },
+  {
+    "PartNumber": "К155ЛА12",
+    "LatinPartNumber": "K155LA12",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x37"
+    ],
+    "CompatibilityNotes": "7437 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "NANDバッファ"
+  },
+  {
+    "PartNumber": "К155ЛА13",
+    "LatinPartNumber": "K155LA13",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x38"
+    ],
+    "CompatibilityNotes": "7438 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "NANDバッファ（オープンコレクタ）"
+  },
+  {
+    "PartNumber": "К155ЛД1",
+    "LatinPartNumber": "K155LD1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x60"
+    ],
+    "CompatibilityNotes": "7460 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "論理拡張器"
+  },
+  {
+    "PartNumber": "К155ЛЕ1",
+    "LatinPartNumber": "K155LE1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x02"
+    ],
+    "CompatibilityNotes": "7402 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2入力NOR"
+  },
+  {
+    "PartNumber": "К155ЛЕ2",
+    "LatinPartNumber": "K155LE2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x23"
+    ],
+    "CompatibilityNotes": "7423 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "ストローブ付きNOR（拡張対応）"
+  },
+  {
+    "PartNumber": "К155ЛЕ3",
+    "LatinPartNumber": "K155LE3",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x25"
+    ],
+    "CompatibilityNotes": "7425 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "ストローブ付きNOR"
+  },
+  {
+    "PartNumber": "К155ЛЕ4",
+    "LatinPartNumber": "K155LE4",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x27"
+    ],
+    "CompatibilityNotes": "7427 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "3入力NOR"
+  },
+  {
+    "PartNumber": "К155ЛЕ6",
+    "LatinPartNumber": "K155LE6",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x128"
+    ],
+    "CompatibilityNotes": "74128 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "NORドライバ"
+  },
+  {
+    "PartNumber": "К155ЛИ1",
+    "LatinPartNumber": "K155LI1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x08"
+    ],
+    "CompatibilityNotes": "7408 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2入力AND"
+  },
+  {
+    "PartNumber": "К155ЛЛ1",
+    "LatinPartNumber": "K155LL1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x32"
+    ],
+    "CompatibilityNotes": "7432 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2入力OR"
+  },
+  {
+    "PartNumber": "К155ЛН1",
+    "LatinPartNumber": "K155LN1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "CompatibilityNotes": "7404 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "インバータ"
+  },
+  {
+    "PartNumber": "К155ЛН2",
+    "LatinPartNumber": "K155LN2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x05"
+    ],
+    "CompatibilityNotes": "7405 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "インバータ（オープンコレクタ）"
+  },
+  {
+    "PartNumber": "К155ЛН3",
+    "LatinPartNumber": "K155LN3",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x06"
+    ],
+    "CompatibilityNotes": "7406 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "反転ドライバ"
+  },
+  {
+    "PartNumber": "К155ЛН5",
+    "LatinPartNumber": "K155LN5",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x16"
+    ],
+    "CompatibilityNotes": "7416 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "反転バッファ"
+  },
+  {
+    "PartNumber": "К155ЛП4",
+    "LatinPartNumber": "K155LP4",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x17"
+    ],
+    "CompatibilityNotes": "7417 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "非反転バッファ"
+  },
+  {
+    "PartNumber": "К155ЛП5",
+    "LatinPartNumber": "K155LP5",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x86"
+    ],
+    "CompatibilityNotes": "7486 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2入力XOR"
+  },
+  {
+    "PartNumber": "К155ЛП9",
+    "LatinPartNumber": "K155LP9",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x07"
+    ],
+    "CompatibilityNotes": "7407 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "非反転ドライバ"
+  },
+  {
+    "PartNumber": "К155ЛР3",
+    "LatinPartNumber": "K155LR3",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x53"
+    ],
+    "CompatibilityNotes": "7453 の機能と比較する。カタログの対応は SN7453。ただし積項の入力数に 3 を含み、標準 SN7453N の 2-2-2-2 と異なる。К131ЛР3 とも区別する。",
+    "Verified": false,
+    "ReferenceFunction": "積和反転ゲート"
+  },
+  {
+    "PartNumber": "К155РЕ3",
+    "LatinPartNumber": "K155RE3",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x188"
+    ],
+    "CompatibilityNotes": "74188 の機能と比較する。販売資料での対応候補。書き込み条件や未使用状態を保証しない。",
+    "Verified": false,
+    "ReferenceFunction": "256ビットPROM"
+  },
+  {
+    "PartNumber": "К155РУ1",
+    "LatinPartNumber": "K155RU1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x81"
+    ],
+    "CompatibilityNotes": "7481 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "16ビットRAM"
+  },
+  {
+    "PartNumber": "К155РУ2",
+    "LatinPartNumber": "K155RU2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x89"
+    ],
+    "CompatibilityNotes": "7489 の機能と比較する。QRZ と EHAM で記憶構成の表記が異なる。販売欄の外形を含めて要照合。",
+    "Verified": false,
+    "ReferenceFunction": "64ビットRAM"
+  },
+  {
+    "PartNumber": "К155ТВ1",
+    "LatinPartNumber": "K155TV1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x72"
+    ],
+    "CompatibilityNotes": "7472 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "ゲート入力付きJKフリップフロップ"
+  },
+  {
+    "PartNumber": "К155ТЛ1",
+    "LatinPartNumber": "K155TL1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x13"
+    ],
+    "CompatibilityNotes": "7413 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "シュミット入力NAND"
+  },
+  {
+    "PartNumber": "К155ТЛ2",
+    "LatinPartNumber": "K155TL2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x14"
+    ],
+    "CompatibilityNotes": "7414 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "シュミットインバータ"
+  },
+  {
+    "PartNumber": "К155ТМ2",
+    "LatinPartNumber": "K155TM2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "CompatibilityNotes": "7474 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "Dフリップフロップ"
+  },
+  {
+    "PartNumber": "К155ТМ7",
+    "LatinPartNumber": "K155TM7",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x75"
+    ],
+    "CompatibilityNotes": "7475 の機能と比較する。対照表では 7475。資料で回路数の記載が異なるため、ラッチの構成と端子は要確認。",
+    "Verified": false,
+    "ReferenceFunction": "Dラッチ"
+  },
+  {
+    "PartNumber": "К155ТМ8",
+    "LatinPartNumber": "K155TM8",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x175"
+    ],
+    "CompatibilityNotes": "74175 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "Dフリップフロップ"
+  },
+  {
+    "PartNumber": "К555ИД7",
+    "LatinPartNumber": "K555ID7",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x138"
+    ],
+    "CompatibilityNotes": "74LS138 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "3→8デコーダ"
+  },
+  {
+    "PartNumber": "К555ИЕ2",
+    "LatinPartNumber": "K555IE2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x90"
+    ],
+    "CompatibilityNotes": "74LS90 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "10進カウンタ"
+  },
+  {
+    "PartNumber": "К555ИЕ5",
+    "LatinPartNumber": "K555IE5",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x93"
+    ],
+    "CompatibilityNotes": "74LS93 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2進カウンタ"
+  },
+  {
+    "PartNumber": "К555ИЕ6",
+    "LatinPartNumber": "K555IE6",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x192"
+    ],
+    "CompatibilityNotes": "74LS192 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "可逆10進カウンタ"
+  },
+  {
+    "PartNumber": "К555ИЕ7",
+    "LatinPartNumber": "K555IE7",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x193"
+    ],
+    "CompatibilityNotes": "74LS193 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "可逆2進カウンタ"
+  },
+  {
+    "PartNumber": "К555ИЕ10",
+    "LatinPartNumber": "K555IE10",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x161"
+    ],
+    "CompatibilityNotes": "74LS161 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "同期2進カウンタ"
+  },
+  {
+    "PartNumber": "К555ИР22",
+    "LatinPartNumber": "K555IR22",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x373"
+    ],
+    "CompatibilityNotes": "74LS373 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "8ビットラッチ"
+  },
+  {
+    "PartNumber": "К555ИР23",
+    "LatinPartNumber": "K555IR23",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x374"
+    ],
+    "CompatibilityNotes": "74LS374 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "8ビットDフリップフロップ"
+  },
+  {
+    "PartNumber": "К555КП2",
+    "LatinPartNumber": "K555KP2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x153"
+    ],
+    "CompatibilityNotes": "74LS153 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "4入力マルチプレクサ"
+  },
+  {
+    "PartNumber": "К555КП7",
+    "LatinPartNumber": "K555KP7",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x151"
+    ],
+    "CompatibilityNotes": "74LS151 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "8入力マルチプレクサ"
+  },
+  {
+    "PartNumber": "К555ЛА1",
+    "LatinPartNumber": "K555LA1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x20"
+    ],
+    "CompatibilityNotes": "74LS20 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "4入力NAND"
+  },
+  {
+    "PartNumber": "К555ЛА2",
+    "LatinPartNumber": "K555LA2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x30"
+    ],
+    "CompatibilityNotes": "74LS30 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "8入力NAND"
+  },
+  {
+    "PartNumber": "К555ЛА3",
+    "LatinPartNumber": "K555LA3",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x00"
+    ],
+    "CompatibilityNotes": "74LS00 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2入力NAND"
+  },
+  {
+    "PartNumber": "К555ЛА4",
+    "LatinPartNumber": "K555LA4",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x10"
+    ],
+    "CompatibilityNotes": "74LS10 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "3入力NAND"
+  },
+  {
+    "PartNumber": "К555ЛА9",
+    "LatinPartNumber": "K555LA9",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x03"
+    ],
+    "CompatibilityNotes": "74LS03 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2入力NAND（オープンコレクタ）"
+  },
+  {
+    "PartNumber": "К555ЛЕ1",
+    "LatinPartNumber": "K555LE1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x02"
+    ],
+    "CompatibilityNotes": "74LS02 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2入力NOR"
+  },
+  {
+    "PartNumber": "К555ЛИ1",
+    "LatinPartNumber": "K555LI1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x08"
+    ],
+    "CompatibilityNotes": "74LS08 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2入力AND"
+  },
+  {
+    "PartNumber": "К555ЛЛ1",
+    "LatinPartNumber": "K555LL1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x32"
+    ],
+    "CompatibilityNotes": "74LS32 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2入力OR"
+  },
+  {
+    "PartNumber": "К555ЛН1",
+    "LatinPartNumber": "K555LN1",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x04"
+    ],
+    "CompatibilityNotes": "74LS04 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "インバータ"
+  },
+  {
+    "PartNumber": "К555ЛП5",
+    "LatinPartNumber": "K555LP5",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x86"
+    ],
+    "CompatibilityNotes": "74LS86 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "2入力XOR"
+  },
+  {
+    "PartNumber": "К555ЛП8",
+    "LatinPartNumber": "K555LP8",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x125"
+    ],
+    "CompatibilityNotes": "74LS125 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "3状態バッファ"
+  },
+  {
+    "PartNumber": "К555ТВ9",
+    "LatinPartNumber": "K555TV9",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x112"
+    ],
+    "CompatibilityNotes": "74LS112 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "JKフリップフロップ"
+  },
+  {
+    "PartNumber": "К555ТЛ2",
+    "LatinPartNumber": "K555TL2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x14"
+    ],
+    "CompatibilityNotes": "74LS14 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "シュミットインバータ"
+  },
+  {
+    "PartNumber": "К555ТМ2",
+    "LatinPartNumber": "K555TM2",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x74"
+    ],
+    "CompatibilityNotes": "74LS74 の機能と比較する。",
+    "Verified": false,
+    "ReferenceFunction": "Dフリップフロップ"
+  },
+  {
+    "PartNumber": "КМ155ИД4",
+    "LatinPartNumber": "KM155ID4",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x155"
+    ],
+    "CompatibilityNotes": "74155 の機能と比較する。К155ИД4 と接頭辞が異なる。出品は SN74155J との比較。",
+    "Verified": false,
+    "ReferenceFunction": "2→4デコーダ"
+  },
+  {
+    "PartNumber": "КМ155ЛП8",
+    "LatinPartNumber": "KM155LP8",
+    "Aliases": [],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "Rare",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x125"
+    ],
+    "CompatibilityNotes": "74125 の機能と比較する。К155ЛП8 と接頭辞が異なる。出品は SN74125J との比較。",
+    "Verified": false,
+    "ReferenceFunction": "3状態バッファ"
   }
 ]

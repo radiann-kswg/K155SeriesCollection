@@ -19,7 +19,7 @@ def get_pdf(source, download):
     cache = CACHE / (digest + ".pdf")
     if download:
         request = Request(urldefrag(source["Url"]).url, headers={
-            "User-Agent": "K1SeriesCollection/1.0 (datasheet verification; https://github.com/radiann-kswg/K1SeriesCollection)",
+            "User-Agent": "K155SeriesCollection/1.0 (datasheet verification; https://github.com/radiann-kswg/K155SeriesCollection)",
             "Accept": "application/pdf",
         })
         with urlopen(request, timeout=60) as response:
@@ -65,14 +65,20 @@ def main():
     _, sources = load()
     if args.part and args.part not in sources:
         parser.error("この型番に資料の登録はありません")
+    if args.page and all(s.get("Format") == "HTML" for s in sources[args.part]):
+        parser.error("この型番は Web 参考資料のみで、表示できる PDF がありません")
     errors = 0
     count = 0
+    web = 0
     checked = {}
     lengths = {}
     for pn, refs in sources.items():
         if args.part and pn != args.part:
             continue
         for s in refs:
+            if s.get("Format") == "HTML":
+                web += 1
+                continue
             count += 1
             if args.download or args.cached:
                 try:
@@ -94,7 +100,7 @@ def main():
                 except (OSError, ValueError, ImportError) as exc:
                     print(pn, s["ExactPartNumber"], exc)
                     errors += 1
-    print(f"出典 {count} 件、エラー {errors} 件")
+    print(f"PDF 出典 {count} 件、エラー {errors} 件、Web 参考資料 {web} 件（書式のみ確認）")
     return int(errors > 0)
 
 

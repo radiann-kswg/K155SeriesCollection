@@ -25,3 +25,9 @@ class CrossRefTest(unittest.TestCase):
         self.assertTrue(crossref([], self.seven))
         for keys in (["K1x99LA9"], ["К199ЛА9", "К199ЛА9"], ["К199ЛА9", "K199LA9"]):
             self.assertTrue(crossref([self.row], [dict(self.seven[0], CompatiblePartNumbers=keys)]))
+
+    def test_catalog_families(self):
+        for cyr, latin in [("КМ155ЛП8", "KM155LP8"), ("К555ЛА3", "K555LA3")]:
+            self.assertEqual(check([dict(self.row, PartNumber=cyr, LatinPartNumber=latin)]), [])
+        for cyr, latin in [("К5550ЛА3", "K5550LA3"), ("К555ЛA3", "K555LA3")]:
+            self.assertTrue(check([dict(self.row, PartNumber=cyr, LatinPartNumber=latin)]))

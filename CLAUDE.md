@@ -1,4 +1,4 @@
-# CLAUDE.md — Claude 向けの入口（K1SeriesCollection）
+# CLAUDE.md — Claude 向けの入口（K155SeriesCollection）
 
 **最初の応答の前に [`AGENTS.md`](AGENTS.md) と [`SOUL.md`](SOUL.md) を開いて、どちらも末尾まで読む。** 規則の正本は `AGENTS.md`、会話のペルソナ「62(ロジ)」は `SOUL.md`。
 

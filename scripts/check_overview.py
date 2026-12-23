@@ -15,8 +15,8 @@ PLAN_RARITIES = {
     "wishlist_legendary_nerd": {"LegendaryNerd(LU)"},
 }
 RARITIES = set().union(*PLAN_RARITIES.values())
-PART_RE = re.compile(r"К[А-ЯЁ]*1[0-9]*[А-ЯЁ]+[0-9]+[А-ЯЁ0-9]*")
-LATIN_RE = re.compile(r"K[A-Z]*1[0-9]*[A-Z]+[0-9]+[A-Z0-9]*")
+PART_RE = re.compile(r"К[А-ЯЁ]*(?:1[0-9]*|555)[А-ЯЁ]+[0-9]+[А-ЯЁ0-9]*")
+LATIN_RE = re.compile(r"K[A-Z]*(?:1[0-9]*|555)[A-Z]+[0-9]+[A-Z0-9]*")
 LEGACY_RE = re.compile(r"K1x[0-9A-Z]+")
 SEVEN_RE = re.compile(r"74x[0-9]+[A-Z]*")
 
@@ -92,6 +92,10 @@ def check(items):
             errors.append(f"{part}: FakeCaution の三値を確認")
         if (item.get("isDIP") is not None and type(item["isDIP"]) is not bool) or type(item.get("Verified")) is not bool:
             errors.append(f"{part}: DIP 品の存在と照合状態を確認")
+        if "ReferenceFunction" in item:
+            label = item["ReferenceFunction"]
+            if not isinstance(label, str) or not label.strip() or any(c in label for c in "|\r\n"):
+                errors.append(f"{part}: 比較用の機能名を確認")
         if item.get("Verified"):
             for key in ("Description", "Description_JP"):
                 if not isinstance(item.get(key), str) or not item[key].strip():

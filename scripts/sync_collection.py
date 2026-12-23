@@ -65,7 +65,10 @@ def validate(items, records):
         for s in row["Sources"]:
             if type(s.get("ReferenceOnly", False)) is not bool:
                 raise ValueError(f"{pn} 参考資料の区分を確認")
-            fields = ("Manufacturer", "ExactPartNumber")
+            web = s.get("Format") == "HTML"
+            if s.get("Format", "PDF") not in ("PDF", "HTML") or (web and not s.get("ReferenceOnly")):
+                raise ValueError(f"{pn} HTML は参考資料に限定")
+            fields = ("DocumentId", "ExactPartNumber") if web else ("Manufacturer", "ExactPartNumber")
             if not s.get("ReferenceOnly"):
                 fields += ("Package", "DocumentId", "Revision")
             for field in fields:
@@ -78,16 +81,20 @@ def validate(items, records):
             url = urlsplit(s["Url"])
             if url.scheme != "https" or not url.hostname:
                 raise ValueError(f"{name} 出典URLを確認")
-            if not re.fullmatch("[0-9a-f]{64}", s["Sha256"]):
+            if not web and not re.fullmatch("[0-9a-f]{64}", s.get("Sha256", "")):
                 raise ValueError(f"{name} SHA-256を確認")
             date.fromisoformat(s["AccessedOn"])
             if s.get("ReferenceOnly"):
                 if name not in parts[pn]:
                     raise ValueError(f"{pn} 参考資料と原綴り・別表記の対応を確認")
+                if "ReadingGuide" in s:
+                    validate_guide(name, s["ReadingGuide"])
             else:
                 validate_guide(name, s.get("ReadingGuide"))
     for item in items:
         pn = item["PartNumber"]
+        if item.get("ReferenceFunction") and pn not in index:
+            raise ValueError(f"{pn} 比較用の機能名に出典なし")
         if item["Verified"] and not any(
                 not s.get("ReferenceOnly") and s["Package"] == f'DIP-{item["Pins"]}' for s in index.get(pn, [])):
             raise ValueError(f"{pn} 照合済みのピン数に対応する DIP 出典なし")
@@ -101,7 +108,11 @@ def source_lines(source):
         yield (f"[{source['ExactPartNumber']} の参考資料]({source['Url']})"
                f"（{source.get('DocumentId') or '資料番号未確認'}、参照日 {source['AccessedOn']}）")
         yield ""
-        yield "メーカー原本との照合は未完了です。端子や定格の確定には使えません。"
+        if "ReadingGuide" in source:
+            guide = source["ReadingGuide"]
+            yield f"{guide['Note']}（読み取り信頼度 {guide['Confidence']}%）"
+            yield ""
+        yield "個別データシートの照合は未完了です。端子や定格の確定には使えません。"
         yield ""
         return
     yield (f"{source['Manufacturer']} **`{source['ExactPartNumber']}`**（{source['Package']}） · "
@@ -125,17 +136,19 @@ def source_lines(source):
 def outputs(items, sources):
     groups = defaultdict(list)
     status = []
-    usage = ["# K1 系 IC 一覧", "",
+    usage = ["# キリル型番のロジック IC 一覧", "",
              "[収録範囲](../README.md) · [照合手順](checklist.md) · [レア度の根拠](../docs/rarity.md)", "",
-             "| キリル型番 | ラテン表記 | 74 系の対応 | 別表記・旧管理番号 | 資料照合 | レア度 |", "|---|---|---|---|---|---|"]
+             "機能は比較用の概略です。資料照合未完の型番は、端子・定格・置換可否を個別に確認してください。", "",
+             "| キリル型番 | ラテン表記 | 機能の目安 | 74 系の対応 | 別表記・旧管理番号 | 資料照合 | レア度 |", "|---|---|---|---|---|---|---|"]
     for item in items:
         pn = item["PartNumber"]
         refs = sources.get(pn, [])
-        makers = {s["ExactPartNumber"]: s["Manufacturer"] for s in refs}
+        makers = {s["ExactPartNumber"]: s["Manufacturer"] for s in refs if s.get("Format") != "HTML"}
         status.append({"PartNumber": pn, "GottenItems_MakerOfDataSheet": makers})
         category = item["Category"] if item["Verified"] else PENDING
         groups[category].append(item)
-        desc = item["Description_JP"] if item["Verified"] else "資料照合未完"
+        desc = item["Description_JP"] if item["Verified"] else item.get("ReferenceFunction", "—")
+        verification = "照合済み" if item["Verified"] else "資料照合未完"
         pins = item["Pins"] if item["Verified"] else "—"
         rarity = "Unknown(-)" if item["Rarity"] is None else item["Rarity"] or "未判定"
         latin = item["LatinPartNumber"]
@@ -143,12 +156,12 @@ def outputs(items, sources):
         numbers = item.get("CompatiblePartNumbers", [])
         related = "、".join(f"[{n}](checklist.md#{n})" for n in numbers) or "—"
         comparison = "、".join(f"[{n}](../../checklist.md#{n})" for n in numbers) or "—"
-        usage.append(f"| [{pn}](parts/{pn}/{pn}.md) | {latin} | {related} | {aliases} | {desc} | {rarity} |")
+        usage.append(f"| [{pn}](parts/{pn}/{pn}.md) | {latin} | {desc} | {related} | {aliases} | {verification} | {rarity} |")
         page = [f"# {pn}　{latin}", "", f"レア度 **{rarity}** · [全型番](../../index.md) · "
                 f"[分類別 JSON](../../../overview/categories/{category}.json) · "
                 "[照合手順](../../checklist.md) · [レア度の根拠](../../../docs/rarity.md)", "",
                 f"- 別表記・旧管理番号　{aliases}", f"- 74 系の対応　{comparison}",
-                f"- 機能　{desc}", "", item.get("CompatibilityNotes", ""), ""]
+                f"- 機能　{desc}（{verification}）", "", item.get("CompatibilityNotes", ""), ""]
         if item.get("FakeCaution") is True:
             page += ["**贋作注意**　刻印と入手経路を確認してください。", ""]
         if item["Verified"]:

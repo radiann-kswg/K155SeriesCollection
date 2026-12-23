@@ -125,6 +125,29 @@ class CollectionTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             verify(b"html", hashlib.sha256(b"html").hexdigest())
 
+    def test_web_references_are_not_datasheets(self):
+        item = self.items[0]
+        pn = item["PartNumber"]
+        ref = dict(Format="HTML", ExactPartNumber=pn, ReferenceOnly=True,
+                   Url="https://example.org/index", DocumentId="型番索引", AccessedOn="2026-12-23")
+        record = dict(PartNumber=pn, Sources=[ref])
+        files = dict(outputs([item], validate([item], [record])))
+        self.assertEqual(json.loads(files[STATUS])[0]["GottenItems_MakerOfDataSheet"], {})
+        self.assertIn("型番索引", files[Path(f"usage/parts/{pn}/{pn}.md")])
+        for bad in (dict(ReferenceOnly=False), dict(Format="other"), dict(DocumentId=""),
+                    dict(Url="file:///a"), dict(ExactPartNumber="К155ЛР2")):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                validate([item], [dict(record, Sources=[dict(ref, **bad)])])
+        with self.assertRaises(ValueError):
+            validate([self.verified], [record])
+
+    def test_function_summary_requires_a_reference(self):
+        item = dict(self.items[0], ReferenceFunction="NAND")
+        with self.assertRaises(ValueError):
+            validate([item], [])
+        for bad in (None, "", "a|b", "a\nb"):
+            self.assertTrue(check([dict(item, ReferenceFunction=bad)]))
+
     def test_reading_guides(self):
         files = dict(outputs(self.items, self.sources))
         for pn, sources in self.sources.items():

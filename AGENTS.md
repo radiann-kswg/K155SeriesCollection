@@ -1,4 +1,4 @@
-# AGENTS.md — K1SeriesCollection
+# AGENTS.md — K155SeriesCollection
 
 > このファイルはすべての AI エージェント（Codex / Claude / GitHub Copilot / その他）が参照する**共通指示の単一の正本（SSOT）**です。
 > エージェント別のファイル（`CLAUDE.md`）には、その道具でしか通じないことだけを書きます。

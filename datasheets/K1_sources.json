@@ -30,6 +30,44 @@
     ]
   },
   {
+    "PartNumber": "К155АГ1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155АГ1",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155АГ3",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155АГ3",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155АГ3 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
     "PartNumber": "К155ИД1",
     "Sources": [
       {
@@ -40,6 +78,1370 @@
         "Url": "https://static.chipdip.ru/lib/918/DOC005918323.pdf",
         "AccessedOn": "2026-11-22",
         "Sha256": "fe1728a2c64b844439efb40334eaea5c12d10c8f56a216d1992cc07be55a488e",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИД3",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИД3",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ИД3 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИД10",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИД10",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ИД10 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИЕ2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИЕ2",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИЕ4",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИЕ4",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИЕ5",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИЕ5",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИЕ6",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИЕ6",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИЕ7",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИЕ7",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИЕ8",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИЕ8",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИЕ9",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИЕ9",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ИЕ9 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИМ3",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИМ3",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИП2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИП2",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ИП2 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИР1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИР1",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИР13",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИР13",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ИР13 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155КП1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155КП1",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155КП1 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155КП2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155КП2",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155КП2 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155КП5",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155КП5",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155КП5 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155КП7",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155КП7",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155КП7 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛА1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛА1",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛА1 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛА2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛА2",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛА2 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛА3",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛА3",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛА3 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛА4",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛА4",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛА4 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛА6",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛА6",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛА6 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛА7",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛА7",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛА7 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛА8",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛА8",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛА9",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛА9",
+        "Format": "HTML",
+        "DocumentId": "QRZ · Замена импортных микросхем отечественными аналогами",
+        "Url": "https://lib.qrz.ru/book/export/html/6595",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛА10",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛА10",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛА11",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛА11",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛА12",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛА12",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛА13",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛА13",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛД1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛД1",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛД1 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛЕ1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛЕ1",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛЕ2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛЕ2",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛЕ3",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛЕ3",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛЕ4",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛЕ4",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛЕ6",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛЕ6",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛЕ6 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛИ1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛИ1",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛИ1 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛЛ1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛЛ1",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛН1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛН1",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛН2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛН2",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛН3",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛН3",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛН3 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛН5",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛН5",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛН5 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛП4",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛП4",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛП5",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛП5",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛП5 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛП9",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛП9",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=21",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛП9 の対応欄。印刷 21 頁、PDF 21 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 21
+          },
+          "PrintedPages": {
+            "21": "21"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ЛР3",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛР3",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=21",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ЛР3 の対応欄。印刷 21 頁、PDF 21 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 21
+          },
+          "PrintedPages": {
+            "21": "21"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155РЕ3",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155РЕ3",
+        "Format": "HTML",
+        "DocumentId": "CAR-LED · К155РЕ3（販売資料）",
+        "Url": "https://car-led.org/p717030209-k155re3-dip16-analog.html",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155РУ1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155РУ1",
+        "Format": "HTML",
+        "DocumentId": "QRZ · Замена импортных микросхем отечественными аналогами",
+        "Url": "https://lib.qrz.ru/book/export/html/6595",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155РУ2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155РУ2",
+        "Format": "HTML",
+        "DocumentId": "QRZ · Замена импортных микросхем отечественными аналогами",
+        "Url": "https://lib.qrz.ru/book/export/html/6595",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ТВ1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ТВ1",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=21",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ТВ1 の対応欄。印刷 21 頁、PDF 21 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 21
+          },
+          "PrintedPages": {
+            "21": "21"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ТЛ1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ТЛ1",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ТЛ2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ТЛ2",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ТМ2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ТМ2",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=21",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ТМ2 の対応欄。印刷 21 頁、PDF 21 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 21
+          },
+          "PrintedPages": {
+            "21": "21"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ТМ7",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ТМ7",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · Аналоги",
+        "Url": "https://microshemca.ru/analog1-1",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ТМ8",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ТМ8",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=21",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、К155ТМ8 の対応欄。印刷 21 頁、PDF 21 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 21
+          },
+          "PrintedPages": {
+            "21": "21"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ИД7",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ИД7",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ИЕ2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ИЕ2",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ИЕ5",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ИЕ5",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ИЕ6",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ИЕ6",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ИЕ7",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ИЕ7",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ИЕ10",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ИЕ10",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ИР22",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ИР22",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ИР23",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ИР23",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555КП2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555КП2",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555КП7",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555КП7",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ЛА1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ЛА1",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ЛА2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ЛА2",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ЛА3",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ЛА3",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ЛА4",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ЛА4",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ЛА9",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ЛА9",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ЛЕ1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ЛЕ1",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ЛИ1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ЛИ1",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ЛЛ1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ЛЛ1",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ЛН1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ЛН1",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ЛП5",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ЛП5",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ЛП8",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ЛП8",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ТВ9",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ТВ9",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ТЛ2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ТЛ2",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К555ТМ2",
+    "Sources": [
+      {
+        "ExactPartNumber": "К555ТМ2",
+        "Format": "HTML",
+        "DocumentId": "РадиоЛоцман · 533, 555",
+        "Url": "https://www.rlocman.ru/comp/koz/adv/advh18.htm",
+        "AccessedOn": "2026-12-23",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "КМ155ИД4",
+    "Sources": [
+      {
+        "ExactPartNumber": "КМ155ИД4",
+        "Manufacturer": "НПО «Интеграл»",
+        "DocumentId": "Изделия и услуги. Краткий каталог",
+        "Revision": "1994",
+        "Url": "https://electronika-5.ru/offtop/pk400/Integral_KK_1994.pdf#page=20",
+        "AccessedOn": "2026-12-23",
+        "Sha256": "0fb49fd94627059c300f97f4a37c9d94c5ea18fd7ef6debadec191cbf3d0cb67",
+        "ReferenceOnly": true,
+        "ReadingGuide": {
+          "Note": "標準ロジックの155系列、КМ155ИД4 の対応欄。印刷 20 頁、PDF 20 頁",
+          "Confidence": 95,
+          "Pages": {
+            "型番対照表": 20
+          },
+          "PrintedPages": {
+            "20": "20"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "PartNumber": "КМ155ЛП8",
+    "Sources": [
+      {
+        "ExactPartNumber": "КМ155ЛП8",
+        "Format": "HTML",
+        "DocumentId": "Микросхемы · К155ЛП8 / КМ155ЛП8",
+        "Url": "https://microshemca.ru/LP8",
+        "AccessedOn": "2026-12-23",
         "ReferenceOnly": true
       }
     ]

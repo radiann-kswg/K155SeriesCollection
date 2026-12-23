@@ -70,7 +70,7 @@ class K1Test(unittest.TestCase):
         self.check_history(read_json(path))
 
     def test_separate_series_and_links(self):
-        seven = ROOT.parent / "7400SeriesCollection"
+        seven = ROOT.parent if ROOT.name == "seriesK1" else ROOT.parent / "7400SeriesCollection"
         master = seven / "overview/7400_series_ic_overview.json"
         guide = (ROOT / "usage/checklist.md").read_text(encoding="utf-8")
         for item in self.items:
@@ -88,8 +88,10 @@ class K1Test(unittest.TestCase):
                 num = row["PartNumber"]
                 rel = f"usage/{row['Category']}/{num}/{num}.md"
                 page = (seven / rel).read_text(encoding="utf-8")
-                self.assertIn(f"(../../7400SeriesCollection/{rel})", guide)
-                self.assertIn(f"(../../../../K1SeriesCollection/usage/parts/{other}/{other}.md)", page)
+                section = guide.split(f"### {num}\n", 1)[1].split("\n##", 1)[0]
+                self.assertIn(f"(https://github.com/radiann-kswg/7400SeriesCollection/blob/main/{rel})", section)
+                self.assertIn(f"(parts/{other}/{other}.md)", section)
+                self.assertIn(f"(../../../seriesK1/usage/parts/{other}/{other}.md)", page)
         history = seven / "getstarting/7400_series_ic_collection_acquisition_history.json"
         if history.exists():
             registered = {name for item in self.items for name in
