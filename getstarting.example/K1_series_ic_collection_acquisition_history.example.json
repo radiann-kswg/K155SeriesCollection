@@ -1,0 +1,29 @@
+[
+  {
+    "PartNumber": "К199ЛА9",
+    "GetStartingECS_JP": [],
+    "Comments": [
+      "架空の記入例。実データには含めない。"
+    ],
+    "GottenItemsMN_Other": [
+      "K199LA9/К199ЛА9"
+    ],
+    "GottenItemsMaker": {},
+    "GottenItemsCheck": {
+      "K199LA9/К199ЛА9": {
+        "ItemState": "owner",
+        "FakeCaution": null,
+        "isConfirmated": null,
+        "SubRarity": {
+          "(未特定)": null
+        }
+      }
+    },
+    "FakeCaution": null,
+    "isConfirmated": null,
+    "GottenItemsMN_CMOS": [],
+    "GottenItemsMN_TTL": [],
+    "LedgerVersion": 2,
+    "Rarity": ""
+  }
+]

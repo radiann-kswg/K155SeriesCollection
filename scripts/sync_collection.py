@@ -7,11 +7,11 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urldefrag, urlsplit
 
-from check_overview import BASE_DIR, OVERVIEW, check
+from check_overview import BASE_DIR, OVERVIEW, check, names
 
 ROOT = Path(BASE_DIR)
-SOURCES = ROOT / "datasheets/various_dip_sources.json"
-STATUS = Path("datasheets/various_dip_series_ic_datasheet_collection_status.json")
+SOURCES = ROOT / "datasheets/K1_sources.json"
+STATUS = Path("datasheets/K1_series_ic_datasheet_collection_status.json")
 PENDING = "_unverified"
 
 
@@ -55,7 +55,7 @@ def validate_guide(name, guide):
 
 def validate(items, records):
     index = {}
-    parts = {item["PartNumber"] for item in items}
+    parts = {item["PartNumber"]: names(item) for item in items}
     seen = set()
     for row in records:
         pn = row["PartNumber"]
@@ -63,7 +63,12 @@ def validate(items, records):
             raise ValueError(f"{pn} 出典の型番が未登録・重複、または空")
         index[pn] = row["Sources"]
         for s in row["Sources"]:
-            for field in ("Manufacturer", "ExactPartNumber", "Package", "DocumentId", "Revision"):
+            if type(s.get("ReferenceOnly", False)) is not bool:
+                raise ValueError(f"{pn} 参考資料の区分を確認")
+            fields = ("Manufacturer", "ExactPartNumber")
+            if not s.get("ReferenceOnly"):
+                fields += ("Package", "DocumentId", "Revision")
+            for field in fields:
                 if not isinstance(s.get(field), str) or not s[field].strip():
                     raise ValueError(f"{pn} {field} が空")
             name = s["ExactPartNumber"]
@@ -76,11 +81,15 @@ def validate(items, records):
             if not re.fullmatch("[0-9a-f]{64}", s["Sha256"]):
                 raise ValueError(f"{name} SHA-256を確認")
             date.fromisoformat(s["AccessedOn"])
-            validate_guide(name, s.get("ReadingGuide"))
+            if s.get("ReferenceOnly"):
+                if name not in parts[pn]:
+                    raise ValueError(f"{pn} 参考資料と原綴り・別表記の対応を確認")
+            else:
+                validate_guide(name, s.get("ReadingGuide"))
     for item in items:
         pn = item["PartNumber"]
         if item["Verified"] and not any(
-                s["Package"] == f'DIP-{item["Pins"]}' for s in index.get(pn, [])):
+                not s.get("ReferenceOnly") and s["Package"] == f'DIP-{item["Pins"]}' for s in index.get(pn, [])):
             raise ValueError(f"{pn} 照合済みのピン数に対応する DIP 出典なし")
     if list(index) != [item["PartNumber"] for item in items if item["PartNumber"] in index]:
         raise ValueError("出典をマスターの型番順に並べてください")
@@ -88,6 +97,13 @@ def validate(items, records):
 
 
 def source_lines(source):
+    if source.get("ReferenceOnly"):
+        yield (f"[{source['ExactPartNumber']} の参考資料]({source['Url']})"
+               f"（{source.get('DocumentId') or '資料番号未確認'}、参照日 {source['AccessedOn']}）")
+        yield ""
+        yield "メーカー原本との照合は未完了です。端子や定格の確定には使えません。"
+        yield ""
+        return
     yield (f"{source['Manufacturer']} **`{source['ExactPartNumber']}`**（{source['Package']}） · "
            f"[{source['DocumentId']}]({source['Url']})　{source['Revision']}")
     yield ""
@@ -109,9 +125,9 @@ def source_lines(source):
 def outputs(items, sources):
     groups = defaultdict(list)
     status = []
-    usage = ["# 汎用 DIP IC 一覧", "",
+    usage = ["# K1 系 IC 一覧", "",
              "[収録範囲](../README.md) · [照合手順](checklist.md) · [レア度の根拠](../docs/rarity.md)", "",
-             "| 汎用型番 | 機能 | ピン数 | レア度 | 資料の実型番 |", "|---|---|---:|---|---|"]
+             "| キリル型番 | ラテン表記 | 74 系の対応 | 別表記・旧管理番号 | 資料照合 | レア度 |", "|---|---|---|---|---|---|"]
     for item in items:
         pn = item["PartNumber"]
         refs = sources.get(pn, [])
@@ -122,16 +138,22 @@ def outputs(items, sources):
         desc = item["Description_JP"] if item["Verified"] else "資料照合未完"
         pins = item["Pins"] if item["Verified"] else "—"
         rarity = "Unknown(-)" if item["Rarity"] is None else item["Rarity"] or "未判定"
-        usage.append(f"| [{pn}](parts/{pn}/{pn}.md) | {desc} | {pins} | {rarity} | "
-                     f"{'、'.join(makers) or '未登録'} |")
-        page = [f"# {pn}　{desc}", "", f"レア度 **{rarity}** · [全型番](../../index.md) · "
+        latin = item["LatinPartNumber"]
+        aliases = "、".join(item.get("Aliases", [])) or "—"
+        numbers = item.get("CompatiblePartNumbers", [])
+        related = "、".join(f"[{n}](checklist.md#{n})" for n in numbers) or "—"
+        comparison = "、".join(f"[{n}](../../checklist.md#{n})" for n in numbers) or "—"
+        usage.append(f"| [{pn}](parts/{pn}/{pn}.md) | {latin} | {related} | {aliases} | {desc} | {rarity} |")
+        page = [f"# {pn}　{latin}", "", f"レア度 **{rarity}** · [全型番](../../index.md) · "
                 f"[分類別 JSON](../../../overview/categories/{category}.json) · "
-                "[照合手順](../../checklist.md) · [レア度の根拠](../../../docs/rarity.md)", ""]
+                "[照合手順](../../checklist.md) · [レア度の根拠](../../../docs/rarity.md)", "",
+                f"- 別表記・旧管理番号　{aliases}", f"- 74 系の対応　{comparison}",
+                f"- 機能　{desc}", "", item.get("CompatibilityNotes", ""), ""]
         if item.get("FakeCaution") is True:
             page += ["**贋作注意**　刻印と入手経路を確認してください。", ""]
         if item["Verified"]:
             page += [f"{item['Description']} · {pins} ピン · {item['Units']} 回路", ""]
-        page += ["## メーカー資料" if refs else "資料未登録", ""]
+        page += ["## 参照資料" if refs else "資料未登録", ""]
         for source in refs:
             page.extend(source_lines(source))
         yield Path(f"usage/parts/{pn}/{pn}.md"), "\n".join(page).rstrip() + "\n"

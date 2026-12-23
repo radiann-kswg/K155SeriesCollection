@@ -16,21 +16,25 @@ class CollectionTest(unittest.TestCase):
     def setUp(self):
         self.items, self.sources = load()
 
+        self.verified = dict(self.items[0], Verified=True, isDIP=True, Pins=14, Units=1,
+                             Category="01_example", Description="Example", Description_JP="例")
+        self.source = dict(self.sources[self.verified["PartNumber"]][0], ReferenceOnly=False,
+                           Manufacturer="EXAMPLE", Package="DIP-14", DocumentId="EXAMPLE", Revision="A",
+                           ReadingGuide={"Note": "例", "Pages": {"端子": 1}, "Confidence": 90})
+
     def test_part_numbers(self):
-        sample = self.items[0]
-        rows = [dict(sample, PartNumber=pn) for pn in ("741", "4164", "6264", "62256", "NE555", "Z80")]
-        self.assertEqual([], check(rows))
-        self.assertTrue(check(rows[::-1]))
-        self.assertTrue(check(rows * 2))
+        self.assertEqual([], check(self.items))
+        self.assertTrue(check(self.items[::-1]))
+        self.assertTrue(check(self.items * 2))
         for pn in ("", "NE５５５", "ne555", "../6264", "COM1", "74HC00", "74X141", "4011", 6264):
             with self.subTest(pn=pn):
-                self.assertTrue(check([dict(sample, PartNumber=pn)]))
+                self.assertTrue(check([dict(self.items[0], PartNumber=pn)]))
 
     def test_master_fields(self):
         for key, value in [("Pins", True), ("Pins", 7), ("Units", 0), ("FakeCaution", 1),
                            ("Category", "../"), ("isDIP", 1), ("Verified", 1), ("Description", " ")]:
             with self.subTest(key=key):
-                self.assertTrue(check([dict(self.items[0], **{key: value})]))
+                self.assertTrue(check([dict(self.verified, **{key: value})]))
 
     def test_rarity_scale(self):
         bands = [
@@ -40,12 +44,12 @@ class CollectionTest(unittest.TestCase):
         ]
         self.assertEqual(list(PLAN_RARITIES.values()), bands)
         for value in set.union(*bands) | {""}:
-            self.assertEqual(check([dict(self.items[0], Rarity=value)]), [])
+            self.assertEqual(check([dict(self.verified, Rarity=value)]), [])
         for value in ("Common", "SSR", None, False):
-            self.assertTrue(check([dict(self.items[0], Rarity=value)]))
+            self.assertTrue(check([dict(self.verified, Rarity=value)]))
 
     def test_unknown_rarity(self):
-        item = dict(PartNumber="TEST123", Verified=False, isDIP=True)
+        item = dict(PartNumber="К199ЛА9", LatinPartNumber="K199LA9", Verified=False)
         self.assertEqual(check([dict(item, Rarity=None)]), [])
         self.assertTrue(check([item]))
         for value in ("Unknown(-)", "null", False):
@@ -53,10 +57,10 @@ class CollectionTest(unittest.TestCase):
 
     def test_rarity_display(self):
         for value, label in [(None, "Unknown(-)"), ("", "未判定")]:
-            item = dict(PartNumber="TEST123", Verified=False, isDIP=True, Rarity=value)
+            item = dict(self.items[0], Verified=False, Rarity=value)
             files = dict(outputs([item], {}))
             self.assertIn(f"| {label} |", files[Path("usage/index.md")])
-            self.assertIn(f"**{label}**", files[Path("usage/parts/TEST123/TEST123.md")])
+            self.assertIn(f"**{label}**", files[Path("usage/parts/К1ЛР551/К1ЛР551.md")])
             self.assertEqual(json.loads(files[Path("overview/categories/_unverified.json")]), [item])
 
     def test_rarity_evidence(self):
@@ -73,10 +77,11 @@ class CollectionTest(unittest.TestCase):
                 self.assertIn(f"**{rating}**", (ROOT / f"usage/parts/{pn}/{pn}.md").read_text(encoding="utf-8"))
 
     def test_verified_package(self):
-        item = self.items[0]
+        item = self.verified
         pn = item["PartNumber"]
-        ref = self.sources[pn][0]
-        for source in (dict(ref, Package="DIP-8"), dict(ref, ReadingGuide=None)):
+        ref = self.source
+        validate([item], [{"PartNumber": pn, "Sources": [ref]}])
+        for source in (self.sources[pn][0], dict(ref, Package="DIP-8"), dict(ref, ReadingGuide=None)):
             with self.assertRaises(ValueError):
                 validate([item], [{"PartNumber": pn, "Sources": [source]}])
 
@@ -126,6 +131,10 @@ class CollectionTest(unittest.TestCase):
             page = files[Path(f"usage/parts/{pn}/{pn}.md")]
             with self.subTest(pn=pn):
                 for source in sources:
+                    if source.get("ReferenceOnly"):
+                        self.assertIn("参考資料", page)
+                        self.assertIn(source["Url"], page)
+                        continue
                     guide = source["ReadingGuide"]
                     self.assertIn(guide["Note"], page)
                     self.assertIn(source["ExactPartNumber"], page)
@@ -141,7 +150,7 @@ class CollectionTest(unittest.TestCase):
     def test_invalid_guide(self):
         item = self.items[0]
         pn = item["PartNumber"]
-        source = self.sources[pn][0]
+        source = self.source
         for fields in [{"Pages": {}}, {"Pages": {"端子": 0}}, {"Pages": {"端子": True}},
                        {"PrintedPages": {"-1": "10"}}, {"Note": ""}, {"Confidence": 84}]:
             with self.subTest(fields=fields), self.assertRaises(ValueError):
@@ -157,12 +166,12 @@ class CollectionTest(unittest.TestCase):
             base = Path(tmp)
             self.assertTrue(sync(base, self.items, self.sources))
             self.assertFalse(sync(base, self.items, self.sources, apply=True))
-            note = base / "usage/parts/6264/notes.md"
+            note = base / "usage/parts/К1ЛР551/notes.md"
             note.write_text("note", encoding="utf-8")
             self.assertFalse(sync(base, self.items, self.sources, apply=True))
             self.assertEqual("note", note.read_text(encoding="utf-8"))
             self.assertTrue(sync(base, self.items[1:], self.sources, apply=True))
-            self.assertTrue((base / "usage/parts/6264/6264.md").exists())
+            self.assertTrue((base / "usage/parts/К1ЛР551/К1ЛР551.md").exists())
 
     def test_links(self):
         for folder in ("usage", "docs", "getstarting.example", "work-in-progress", "."):
@@ -170,4 +179,10 @@ class CollectionTest(unittest.TestCase):
             for path in paths:
                 for link in re.findall(r"\]\(([^ )#]+)", path.read_text(encoding="utf-8")):
                     if "://" not in link:
+                        if link.startswith("../../7400SeriesCollection/"):
+                            url = link.replace("../../7400SeriesCollection/",
+                                               "https://github.com/radiann-kswg/7400SeriesCollection/blob/main/")
+                            self.assertIn(url, path.read_text(encoding="utf-8"))
+                            if not (ROOT.parent / "7400SeriesCollection").is_dir():
+                                continue
                         self.assertTrue((path.parent / link).exists(), (path.name, link))

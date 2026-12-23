@@ -1,4 +1,4 @@
-# CLAUDE.md — Claude 向けの入口（VariousDIPSeriesCollection）
+# CLAUDE.md — Claude 向けの入口（K1SeriesCollection）
 
 **最初の応答の前に [`AGENTS.md`](AGENTS.md) と [`SOUL.md`](SOUL.md) を開いて、どちらも末尾まで読む。** 規則の正本は `AGENTS.md`、会話のペルソナ「62(ロジ)」は `SOUL.md`。
 
@@ -7,4 +7,3 @@
 Claude 向け補足（共通の指示は `AGENTS.md` にだけ書く。ここには Claude の道具でしか通じないことだけを書く）:
 
 - データシートの目視照合は、PDF のページを Read で開いて行う。文字層から抜いた数値も、該当ページを目視してから採用する。
-- README の図（`docs/design/images/`）の編集元は Claude Design のキャンバス「VariousDIPSeriesCollection README 図解」（https://claude.ai/artifact/BX2tz5xMHdJKuXpFmZBfFk）。図の一覧は `docs/design/images/README.md`。図の見た目には `emil-design-eng` スキルを使い、仕上がりは PNG を Read で開いて目で確かめる。

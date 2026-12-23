@@ -1,7 +1,7 @@
 .[pP]rivate/
 .[tT]emp/
 
-# 手元のデータシート（PDF は公開しない。参照情報は datasheets/various_dip_sources.json に書く）
+# 手元のデータシート（PDF は公開しない。参照情報は datasheets/K1_sources.json に書く）
 datasheets/_download/
 datasheets/**/*.pdf
 datasheets/**/*.PDF

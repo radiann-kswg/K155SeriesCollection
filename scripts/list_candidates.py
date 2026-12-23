@@ -13,7 +13,7 @@ def candidates(items, history):
 
 
 if __name__ == "__main__":
-    path = ROOT / "getstarting/various_dip_series_ic_collection_acquisition_history.json"
+    path = ROOT / "getstarting/K1_series_ic_collection_acquisition_history.json"
     if not path.is_file():
         sys.exit("手元の入手履歴がありません。getstarting.example/README.md を参照してください。")
     history = json.loads(path.read_text(encoding="utf-8"))
@@ -21,5 +21,5 @@ if __name__ == "__main__":
     print("汎用型番", "レア度", "機能", "DIPの実型番例", sep="\t")
     for item in candidates(items, history):
         pn = item["PartNumber"]
-        example = next(s["ExactPartNumber"] for s in sources[pn] if s["Package"] == f'DIP-{item["Pins"]}')
+        example = next(s["ExactPartNumber"] for s in sources[pn] if not s.get("ReferenceOnly") and s["Package"] == f'DIP-{item["Pins"]}')
         print(pn, item["Rarity"], item["Description_JP"], example, sep="\t")

@@ -1,0 +1,58 @@
+[
+  {
+    "PartNumber": "К1ЛР551",
+    "LatinPartNumber": "K1LR551",
+    "Aliases": [
+      "К155ЛР1",
+      "K155LR1",
+      "K1x55LR1"
+    ],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x50"
+    ],
+    "CompatibilityNotes": "装置技術資料の印刷29頁、表8に旧表記と後継表記の対応がある。後継表記の資料を旧刻印へ適用する際は、外形と端子を個別に確認する。",
+    "Verified": false
+  },
+  {
+    "PartNumber": "К131ЛР3",
+    "LatinPartNumber": "K131LR3",
+    "Aliases": [
+      "K1x31LR3"
+    ],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x53"
+    ],
+    "CompatibilityNotes": "既存の照合記録は 74H53 との対応に限定している。標準 7453 と同じ配線を前提にしない。",
+    "Verified": false
+  },
+  {
+    "PartNumber": "К155ИД1",
+    "LatinPartNumber": "K155ID1",
+    "Aliases": [
+      "K1x551D1"
+    ],
+    "Category": "",
+    "Description": "",
+    "Description_JP": "",
+    "Rarity": "",
+    "Units": null,
+    "Pins": null,
+    "CompatiblePartNumbers": [
+      "74x141"
+    ],
+    "CompatibilityNotes": "旧管理番号の 1D1 は検索用に保存する。ラテン表記は ID1。実装条件は製品ごとに照合する。",
+    "Verified": false
+  }
+]

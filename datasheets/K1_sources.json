@@ -1,0 +1,47 @@
+[
+  {
+    "PartNumber": "К1ЛР551",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ЛР1",
+        "Manufacturer": "(unknown)",
+        "DocumentId": "",
+        "Revision": "",
+        "Url": "https://doc.platan.ru/pdf/datasheets/russia/K155LR1.pdf",
+        "AccessedOn": "2026-11-22",
+        "Sha256": "9ac412e815ef60aee074ef1248a08c265a9d264d7020213d5045fff48ddf1e86",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К131ЛР3",
+    "Sources": [
+      {
+        "ExactPartNumber": "К131ЛР3",
+        "Manufacturer": "(unknown)",
+        "DocumentId": "",
+        "Revision": "",
+        "Url": "https://ipelectron.ru/upload/iblock/a7b/a7b33cd3_1c60_11e3_a2b2_000423b8155e_a7b33cdc_1c60_11e3_a2b2_000423b8155e.pdf",
+        "AccessedOn": "2026-11-22",
+        "Sha256": "12cc2dc30f8a737284eb6aac1bf9169c52644fe7ccae04ff1014949a67162596",
+        "ReferenceOnly": true
+      }
+    ]
+  },
+  {
+    "PartNumber": "К155ИД1",
+    "Sources": [
+      {
+        "ExactPartNumber": "К155ИД1",
+        "Manufacturer": "(unknown)",
+        "DocumentId": "DOC005918323",
+        "Revision": "",
+        "Url": "https://static.chipdip.ru/lib/918/DOC005918323.pdf",
+        "AccessedOn": "2026-11-22",
+        "Sha256": "fe1728a2c64b844439efb40334eaea5c12d10c8f56a216d1992cc07be55a488e",
+        "ReferenceOnly": true
+      }
+    ]
+  }
+]
