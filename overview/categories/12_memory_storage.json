@@ -1,0 +1,101 @@
+[
+  {
+    "PartNumber": "6116",
+    "Category": "12_memory_storage",
+    "isDIP": true,
+    "Description": "2K × 8 asynchronous static RAM",
+    "Description_JP": "2K語 × 8ビットの非同期SRAM",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 24,
+    "Verified": true
+  },
+  {
+    "PartNumber": "6264",
+    "Category": "12_memory_storage",
+    "isDIP": true,
+    "Description": "8K × 8 static RAM (64 Kbit)",
+    "Description_JP": "8K語 × 8ビットのスタティックRAM（64 Kbit）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 28,
+    "Verified": true
+  },
+  {
+    "PartNumber": "62256",
+    "Category": "12_memory_storage",
+    "isDIP": true,
+    "Description": "32K × 8 static RAM (256 Kbit)",
+    "Description_JP": "32K語 × 8ビットのスタティックRAM（256 Kbit）",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 28,
+    "Verified": true
+  },
+  {
+    "PartNumber": "27C010",
+    "Category": "12_memory_storage",
+    "isDIP": true,
+    "Description": "128K × 8 one-time programmable EPROM",
+    "Description_JP": "128K語 × 8ビットのOTP EPROM",
+    "Rarity": "Abolition(R+)",
+    "Units": 1,
+    "Pins": 32,
+    "Verified": true
+  },
+  {
+    "PartNumber": "27C020",
+    "Category": "12_memory_storage",
+    "isDIP": true,
+    "Description": "256K × 8 one-time programmable EPROM",
+    "Description_JP": "256K語 × 8ビットのOTP EPROM",
+    "Rarity": "Abolition(R+)",
+    "Units": 1,
+    "Pins": 32,
+    "Verified": true
+  },
+  {
+    "PartNumber": "27C040",
+    "Category": "12_memory_storage",
+    "isDIP": true,
+    "Description": "512K × 8 one-time programmable EPROM",
+    "Description_JP": "512K語 × 8ビットのOTP EPROM",
+    "Rarity": "Abolition(R+)",
+    "Units": 1,
+    "Pins": 32,
+    "Verified": true
+  },
+  {
+    "PartNumber": "27C080",
+    "Category": "12_memory_storage",
+    "isDIP": true,
+    "Description": "1M × 8 one-time programmable EPROM",
+    "Description_JP": "1M語 × 8ビットのOTP EPROM",
+    "Rarity": "Abolition(R+)",
+    "Units": 1,
+    "Pins": 32,
+    "Verified": true
+  },
+  {
+    "PartNumber": "27C256",
+    "Category": "12_memory_storage",
+    "isDIP": true,
+    "Description": "32K × 8 one-time programmable EPROM",
+    "Description_JP": "32K語 × 8ビットのOTP EPROM",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 28,
+    "Verified": true
+  },
+  {
+    "PartNumber": "HM65728B",
+    "Category": "12_memory_storage",
+    "isDIP": true,
+    "Description": "2K × 8 static RAM (16 Kbit)",
+    "Description_JP": "2K語 × 8ビットのスタティックRAM",
+    "Rarity": "Rare",
+    "Units": 1,
+    "Pins": 24,
+    "Verified": true
+  }
+]

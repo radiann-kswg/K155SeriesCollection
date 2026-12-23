@@ -1,0 +1,23 @@
+[
+  {
+    "PartNumber": "6264",
+    "isDIP": true,
+    "GetStartingECS_JP": [],
+    "Comments": [
+      "記入例。実際の入手履歴を作るときは、この行を取り除く。"
+    ],
+    "GottenItemsMN_Other": [
+      "HM6264BLP-8L"
+    ],
+    "GottenItemsMaker": {},
+    "GottenItemsCheck": {
+      "HM6264BLP-8L": {
+        "ItemState": "owner",
+        "FakeCaution": null,
+        "isConfirmated": null
+      }
+    },
+    "FakeCaution": null,
+    "isConfirmated": null
+  }
+]

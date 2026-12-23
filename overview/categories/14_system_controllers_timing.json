@@ -1,0 +1,68 @@
+[
+  {
+    "PartNumber": "LM555",
+    "Category": "14_system_controllers_timing",
+    "isDIP": true,
+    "Description": "Single precision timer",
+    "Description_JP": "単回路タイマー",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 8,
+    "Verified": true
+  },
+  {
+    "PartNumber": "NE555",
+    "Category": "14_system_controllers_timing",
+    "isDIP": true,
+    "Description": "Single bipolar timer for delays and oscillation",
+    "Description_JP": "時間遅延や発振に使う単回路バイポーラタイマー",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 8,
+    "Verified": true
+  },
+  {
+    "PartNumber": "NE556",
+    "Category": "14_system_controllers_timing",
+    "isDIP": true,
+    "Description": "Dual precision timer",
+    "Description_JP": "2回路バイポーラタイマー",
+    "Rarity": "Commons",
+    "Units": 2,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
+    "PartNumber": "TLC555",
+    "Category": "14_system_controllers_timing",
+    "isDIP": true,
+    "Description": "Single CMOS timer",
+    "Description_JP": "単回路CMOSタイマー",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 8,
+    "Verified": true
+  },
+  {
+    "PartNumber": "TLC556",
+    "Category": "14_system_controllers_timing",
+    "isDIP": true,
+    "Description": "Dual CMOS timer",
+    "Description_JP": "2回路CMOSタイマー",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
+    "PartNumber": "Z84C30",
+    "Category": "14_system_controllers_timing",
+    "isDIP": true,
+    "Description": "Z80 CTC four-channel counter/timer",
+    "Description_JP": "Z80用4チャネルカウンター／タイマー（CTC）",
+    "Rarity": "Abolition(R+)",
+    "Units": 4,
+    "Pins": 28,
+    "Verified": true
+  }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "PartNumber": "4N35",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Single phototransistor optocoupler with a base lead",
+    "Description_JP": "フォトトランジスター出力フォトカプラー",
+    "Rarity": "Commons",
+    "Units": 1,
+    "Pins": 6,
+    "Verified": true
+  },
+  {
+    "PartNumber": "4N36",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Phototransistor optocoupler with base connection",
+    "Description_JP": "ベース端子付きフォトトランジスター出力フォトカプラー",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 6,
+    "Verified": true
+  },
+  {
+    "PartNumber": "4N37",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Phototransistor optocoupler with base connection",
+    "Description_JP": "ベース端子付きフォトトランジスター出力フォトカプラー",
+    "Rarity": "Normal",
+    "Units": 1,
+    "Pins": 6,
+    "Verified": true
+  },
+  {
+    "PartNumber": "MAX232",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Dual RS-232 driver and receiver with charge pump",
+    "Description_JP": "チャージポンプ内蔵RS-232送受信器（送信2・受信2）",
+    "Rarity": "Normal",
+    "Units": 2,
+    "Pins": 16,
+    "Verified": true
+  },
+  {
+    "PartNumber": "MC1488",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Quad RS-232 line driver",
+    "Description_JP": "4回路RS-232ラインドライバー",
+    "Rarity": "Abolition(R+)",
+    "Units": 4,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
+    "PartNumber": "MC1489",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Quad RS-232 line receiver",
+    "Description_JP": "4回路RS-232ラインレシーバー",
+    "Rarity": "Abolition(R+)",
+    "Units": 4,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
+    "PartNumber": "MC75108",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Dual differential line receiver with open-collector outputs",
+    "Description_JP": "2回路差動ラインレシーバー",
+    "Rarity": "Rare",
+    "Units": 2,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
+    "PartNumber": "SN75188",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Quad RS-232 line driver",
+    "Description_JP": "4回路RS-232ラインドライバー",
+    "Rarity": "Normal+",
+    "Units": 4,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
+    "PartNumber": "SN75189A",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Quad RS-232 line receiver",
+    "Description_JP": "4回路RS-232ラインレシーバー",
+    "Rarity": "Normal",
+    "Units": 4,
+    "Pins": 14,
+    "Verified": true
+  },
+  {
+    "PartNumber": "Z8441",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Z80 SIO/1 dual-channel serial I/O controller",
+    "Description_JP": "Z80用2チャネルシリアルI/O（SIO/1）",
+    "Rarity": "Rare",
+    "Units": 2,
+    "Pins": 40,
+    "Verified": true
+  },
+  {
+    "PartNumber": "Z84C20",
+    "Category": "15_interfaces_links",
+    "isDIP": true,
+    "Description": "Z80 PIO dual-port parallel I/O controller",
+    "Description_JP": "Z80用2ポートパラレルI/O（PIO）",
+    "Rarity": "Rare",
+    "Units": 2,
+    "Pins": 40,
+    "Verified": true
+  }
+]
