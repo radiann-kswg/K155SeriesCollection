@@ -55,6 +55,12 @@
 - 資料照合、参考資料、通電試験を区別する。[資料照合手順](usage/checklist.md#資料照合)を使い、資料のない仕様を補わない。PDF 本体や画像を Git に入れない。
 - 生成物は `scripts/sync_collection.py` から再生成し、README の検査で旧生成物、リンク切れ、別名の重複がないことを確かめる。
 
+## 回路構造資料（`structures/` サブモジュール）
+
+- `structures/` は別リポジトリ [K155SeriesStructure](https://github.com/radiann-kswg/K155SeriesStructure) の git サブモジュール（片方向。Structure 側はこのリポジトリを持たない）。К155・К131 などの内部構造（トランジスタレベルの図、構造の型、型番ごとの補足）を収める。ピン配置・真理値表・定格は引き続き `usage/` が担当する。
+- 参照先は Structure の push 済みの `main` のコミットにする。Structure 側が進んだら、このリポジトリで `structures/` の参照先を進めるコミットを作る。サブモジュールの中では編集・コミットしない。
+- `usage/` から構造を参照するときは `../../../structures/...` への相対リンクを使う。型番別の補足は `structures/parts/{原綴りの型番}.md`。取得していない作業コピーではリンク検査に落ちるので、先に `git submodule update --init` を実行する。
+
 ## 現物と台帳
 
 - 写真の照合はワークスペースの `ic-photo-check` と[台帳の記入方法](getstarting.example/README.md)を使う。送信回・画像番号・位置を区別して型番、ロゴ、ロットを読み、全景と接写で同じ個体を二重に数えない。不鮮明な刻印や個数は保留し、本人による確認は写真と区別する。
