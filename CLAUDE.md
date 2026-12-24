@@ -7,3 +7,4 @@
 Claude 向け補足（共通の指示は `AGENTS.md` にだけ書く。ここには Claude の道具でしか通じないことだけを書く）:
 
 - データシートの目視照合は、PDF のページを Read で開いて行う。文字層から抜いた数値も、該当ページを目視してから採用する。
+- README の図（`docs/design/images/`）の編集元は Claude Design のキャンバス「K155SeriesCollection README 図解」（https://claude.ai/artifact/PvoG8hdnUjDarFosZQNKTr）。図の一覧は `docs/design/images/README.md`。図の見た目には `emil-design-eng` スキルを使い、仕上がりは PNG を Read で開いて目で確かめる。

@@ -2,11 +2,36 @@
 
 # K155SeriesCollection
 
-キリル文字のロジック IC を、原綴り、ラテン表記、74 系の対応番号から探せます。[型番一覧](usage/index.md) · [互換ロジックの比較](usage/checklist.md) · [台帳の作り方](getstarting.example/README.md)
+**キリル文字の型番を持つソ連・東欧のロジック IC（К155・КМ155・К555・К131 と旧表記）を、型番ひとつから調べられる収集データベース。** 原綴り、ラテン表記、74 系の対応番号のどれからでも引けて、小口での入手のしやすさ（レア度）、資料の出典、回路の中身へたどれます。**[型番一覧を開く](usage/index.md)**
 
-К155・КМ155、К555、К131 と旧表記を含む85件を収録しています。[入手性の査定と保留理由](docs/rarity.md)から販売表示を確認できます。収録した型番は所持品の一覧ではありません。
+![キリル型番ひとつから、型番一覧・互換ロジック・入手しやすさ・資料・型番ごとの頁・回路の中身の 6 つへ同じ番号でたどれる](docs/design/images/collection_features.png)
 
-## 読み方の例
+## どこから調べるか
+
+| 目的 | 入口 |
+|---|---|
+| 型番で探す | [型番別ページの一覧](usage/index.md) · [分類別 JSON](overview/categories/) · [マスター](overview/K1_series_ic_overview.json) |
+| 74 系の番号から探す | [互換ロジックの比較](usage/checklist.md) |
+| 入手のしやすさと保留理由を見る | [レア度の査定](docs/rarity.md) |
+| 資料の出典をたどる | [出典・参照日・SHA-256](datasheets/K1_sources.json) · [収集状況](datasheets/K1_series_ic_datasheet_collection_status.json) |
+| 資料と実品を照合する | [資料照合の手順](usage/checklist.md#資料照合) |
+| 回路の中身を読む | [`structures/`](https://github.com/radiann-kswg/K155SeriesStructure)（サブモジュール K155SeriesStructure。トランジスタとゲートの組み方の図と、[型番から頁を引く表](https://github.com/radiann-kswg/K155SeriesStructure/blob/main/parts/README.md)） |
+| 個人の入手履歴を付ける | [台帳の作り方](getstarting.example/README.md) |
+
+> **収録状況（2026-12-24）**
+>
+> | 項目 | 件数 |
+> |---|---|
+> | 収録している型番 | 85 |
+> | 74 系の対応番号を記録した型番 | 81 |
+> | 参考資料を登録した型番 | 85 |
+> | 分類・機能・回路数・ピン数をメーカー資料で照合した型番 | 0 |
+>
+> 参考資料は照合の手がかりで、端子や定格の確定には使えません。収録した型番は所持品の一覧ではありません。
+
+## 型番の読み方
+
+![К155ЛА3 を К・155・ЛА・3 に分け、先頭の文字・シリーズ・機能・番号として読む。同じ型番のキリル表記、ラテン表記、74 系の番号を並べた表](docs/design/images/part_number.png)
 
 | キリル型番 | ラテン表記 | 74 系との対応 | 照合時の注意 |
 |---|---|---|---|
@@ -19,9 +44,26 @@
 
 表のリンクは機能を比べるためのものです。電気的な置き換えには、実型番・製造元・世代・外形ごとに端子と定格を確認してください。収録範囲は [74 系の照合記録](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/work-in-progress/2026-12-08_compatible_part_numbers.md)から始めています。網羅的なシリーズ一覧ではありません。
 
-GitHub と独立した作業コピーの名前は `K155SeriesCollection` です。台帳識別子 `K1`、`K1_` で始まるファイル名と旧管理番号は維持しています。7400SeriesCollection では `seriesK1/` から公開データを参照します。実品の台帳は独立した作業コピーにだけ置きます。
+## まず試す
 
-## 型番を登録する
+Python 3.10 以上で、リポジトリのルートから実行します。標準ライブラリだけで動きます。
+
+```sh
+python scripts/check_overview.py
+```
+
+公開マスターの形と並びを検査し、件数（照合済み、レア度あり）を表示します。
+
+回路構造の資料（`structures/`）はサブモジュールです。取得していないときは次を実行します。
+
+```sh
+git submodule update --init
+```
+
+## 詳しく
+
+<details>
+<summary><b>型番の登録</b></summary>
 
 [公開マスター](overview/K1_series_ic_overview.json)に1型番1行を置きます。原綴りの数字列を数値として並べます。
 
@@ -33,7 +75,10 @@ GitHub と独立した作業コピーの名前は `K155SeriesCollection` です�
 - `Verified` はメーカー資料で分類、日英の説明、回路数とピン数を確認したときに true とします。[出典](datasheets/K1_sources.json)の `ReferenceOnly: true` は照合の手がかりです。参考資料のハッシュ一致だけでは確認済みにしません。
 - `isDIP` は DIP がある場合 true、類似外形のみなら null、どちらも存在しない場合 false、未確認なら省略します。`Rarity` は[査定手順](docs/rarity.md)を参照してください。`FakeCaution` の省略と null は未判定です。
 
-## 更新と検査
+</details>
+
+<details>
+<summary><b>データの更新と検査</b></summary>
 
 Python 3.10 以上で、リポジトリ直下から実行します。
 
@@ -53,4 +98,38 @@ python scripts/check_overview.py --crossref ../7400SeriesCollection/overview/740
 python ../7400SeriesCollection/scripts/ledger_rarity.py .
 ```
 
-[作業の指針](AGENTS.md) · [変更記録](work-in-progress/) · [ライセンス](LICENSE) · [会話設定の利用条件](ROLEPLAY-LICENSE.md) · [紋章の利用条件](docs/brand/README.md)
+作業の規則は [AGENTS.md](AGENTS.md)、経緯は[作業記録](work-in-progress/)にあります。
+
+</details>
+
+<details>
+<summary><b>7400SeriesCollection との関係</b></summary>
+
+GitHub と独立した作業コピーの名前は `K155SeriesCollection` です。台帳識別子 `K1`、`K1_` で始まるファイル名と旧管理番号は維持しています。7400SeriesCollection では `seriesK1/` から公開データを参照します。実品の台帳は独立した作業コピーにだけ置きます。
+
+</details>
+
+<details>
+<summary><b>フォルダの構成</b></summary>
+
+```text
+K155SeriesCollection/
+├── overview/                 # マスターと、分類ごとの一覧
+├── datasheets/               # 出典の記録と収集状況（PDF 本体は Git 管理外）
+├── usage/                    # 型番別ページ、互換ロジックの比較、資料照合の手順
+├── structures/               # 【サブモジュール】回路構造の資料（K155SeriesStructure）
+├── docs/                     # レア度の査定、概要の図、ロゴ
+├── schemas/                  # レア度の列挙定義
+├── scripts/                  # 検査、一覧の生成、出典の確認、テスト
+├── getstarting.example/      # 台帳（入手履歴）の雛形。実データの getstarting/ は Git 管理外
+├── work-in-progress/         # 作業ログと調査記録
+└── AGENTS.md                 # 作業の規則（AI エージェント共通）
+```
+
+</details>
+
+## ライセンス
+
+リポジトリ本体は [MIT License](LICENSE)。`SOUL.md`（会話用のロールプレイプロンプト）は対象外で、条件は [ROLEPLAY-LICENSE.md](ROLEPLAY-LICENSE.md) にあります。概要の図の書体（マルミーニャ・でんきチップ・ヘッドアップデイジー）は SIL OFL 1.1 で、画像に描いただけです。フォントのファイルは含みません。
+
+ラストラステクニカ・インストゥルメントのロゴ（[`docs/brand/`](docs/brand/README.md)）はこのリポジトリの MIT License の対象に含まず、[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ja) で提供します。
