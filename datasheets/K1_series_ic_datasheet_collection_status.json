@@ -1,15 +1,2031 @@
 [
   {
+    "PartNumber": "130ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "130ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "130ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "130ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "130ЛА6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "130ЛД1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "130ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "130ЛР1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "130ЛР3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "130ЛР4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "130ТВ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "130ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133АГ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИВ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИД1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИД3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИД4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИД10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИД24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИЕ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИЕ5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИЕ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИЕ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИЕ14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИЕ201",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИЕ401",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИЕ501",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИМ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИМ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИР1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИР13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИР15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ИР32",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛА6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛА8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛА10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛА11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛА12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛД1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛЕ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛЕ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛН3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛН5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛП9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛР1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛР3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ЛР4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ПП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ПР6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ПР7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133РП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133РП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133РУ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133РУ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ТВ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ТВ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ТЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ТЛ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ТМ5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ТМ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "133ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ГГ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИД14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИЕ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИЕ14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИЕ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИЕ16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИЕ17",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИЕ18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИР12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ИР24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛА9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛА12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛА13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛР10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530РУ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ТВ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ТВ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ТВ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ТЛ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "530ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533АГ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533АГ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533АП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533АП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ВЖ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИВ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИВ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИВ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИД3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИД4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИД5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИД6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИД10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИД18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ17",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ19",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИЕ20",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИК4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИМ5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИМ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИМ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИП9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР11А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР25",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР26",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР27",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР28",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР29",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР30",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР32",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ИР35",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533КП11А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533КП13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533КП14А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533КП20",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛА6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛА9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛА10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛА11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛА12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛА13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛИ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛИ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛИ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛЛ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛН7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛП13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛР4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛР13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ЛР401",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ТВ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ТМ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ТМ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "533ТР2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "564ГГ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "564ИД1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "564ИЕ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "564ИЕ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "564ИР2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "564ИР16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "564КП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "564КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "564КТ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "564ЛЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "564ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "564ПР1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "564ПУ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "589АП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "589ИК14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "589ИР12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1526ИД1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1526ИЕ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1526ИР2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1526КП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1526КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1526ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1526ПР1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1530ЛА20",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1530ЛИ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531АП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531АП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИД14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИЕ18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИМ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИР8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИР40",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИР41",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ИР42",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ЛР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531СП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ТВ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ТВ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ТВ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1531ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533АГ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533АП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533АП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533АП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533АП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533АП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533АП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533АП17",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИД3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИД4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИЕ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИЕ5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИЕ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИЕ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИЕ18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР26",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР27",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР29",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР32",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР33",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР34",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР35",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР37",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ИР38",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533КП11А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533КП13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533КП14А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛА8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛА9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛА10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛА13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛИ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛИ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛИ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛЛ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛН8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛР4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ЛР13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ТВ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ТВ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ТВ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ТВ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1533ТР2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1554АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1554ИД4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1554ИЕ19",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1554ИР35",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1554КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1554ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1554ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1554ЛР13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1554ТВ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1554ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564АГ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ИВ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ИД3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ИЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ИЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ИЕ19",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ИП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ИП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ИП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ИР8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ИР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ИР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564КП13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛЕ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛН7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛП13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ПУ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ПУ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ТВ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ТМ5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ТМ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1564ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1594ИД4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1594ИЕ19",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1594ИП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1594ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "1594ЛП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "И133ИМ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "И133ИМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "И133ИМ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "И133ИР1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "И133ЛА11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "И133ЛА12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "И133ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "И133ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "И133ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "И133ТМ5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "И133ТМ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "И533ИД5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "И1533КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К1ЛР551",
     "GottenItems_MakerOfDataSheet": {
       "К155ЛР1": "(unknown)"
     }
   },
   {
+    "PartNumber": "К131ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К131ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К131ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К131ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К131ЛА6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К131ЛД1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К131ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К131ЛР1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К131ЛР3",
     "GottenItems_MakerOfDataSheet": {
       "К131ЛР3": "(unknown)"
     }
+  },
+  {
+    "PartNumber": "К131ЛР4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К131ТВ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К131ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
   },
   {
     "PartNumber": "К155АГ1",
@@ -20,6 +2036,10 @@
     "GottenItems_MakerOfDataSheet": {
       "К155АГ3": "НПО «Интеграл»"
     }
+  },
+  {
+    "PartNumber": "К155ИВ1",
+    "GottenItems_MakerOfDataSheet": {}
   },
   {
     "PartNumber": "К155ИД1",
@@ -34,10 +2054,18 @@
     }
   },
   {
+    "PartNumber": "К155ИД4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К155ИД10",
     "GottenItems_MakerOfDataSheet": {
       "К155ИД10": "НПО «Интеграл»"
     }
+  },
+  {
+    "PartNumber": "К155ИД24",
+    "GottenItems_MakerOfDataSheet": {}
   },
   {
     "PartNumber": "К155ИЕ2",
@@ -70,6 +2098,18 @@
     }
   },
   {
+    "PartNumber": "К155ИЕ14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155ИМ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155ИМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К155ИМ3",
     "GottenItems_MakerOfDataSheet": {}
   },
@@ -80,6 +2120,14 @@
     }
   },
   {
+    "PartNumber": "К155ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155ИП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К155ИР1",
     "GottenItems_MakerOfDataSheet": {}
   },
@@ -88,6 +2136,14 @@
     "GottenItems_MakerOfDataSheet": {
       "К155ИР13": "НПО «Интеграл»"
     }
+  },
+  {
+    "PartNumber": "К155ИР15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155ИР32",
+    "GottenItems_MakerOfDataSheet": {}
   },
   {
     "PartNumber": "К155КП1",
@@ -162,6 +2218,10 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "К155ЛА10В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К155ЛА11",
     "GottenItems_MakerOfDataSheet": {}
   },
@@ -212,6 +2272,10 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "К155ЛЛ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К155ЛН1",
     "GottenItems_MakerOfDataSheet": {}
   },
@@ -232,6 +2296,22 @@
     }
   },
   {
+    "PartNumber": "К155ЛН5А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155ЛН5В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155ЛН6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155ЛН7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К155ЛП4",
     "GottenItems_MakerOfDataSheet": {}
   },
@@ -242,10 +2322,30 @@
     }
   },
   {
+    "PartNumber": "К155ЛП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К155ЛП9",
     "GottenItems_MakerOfDataSheet": {
       "К155ЛП9": "НПО «Интеграл»"
     }
+  },
+  {
+    "PartNumber": "К155ЛП9А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155ЛП9В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155ЛП10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155ЛП11",
+    "GottenItems_MakerOfDataSheet": {}
   },
   {
     "PartNumber": "К155ЛР3",
@@ -254,7 +2354,27 @@
     }
   },
   {
+    "PartNumber": "К155ЛР4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155ПР6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155ПР7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К155РЕ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155РП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155РП3",
     "GottenItems_MakerOfDataSheet": {}
   },
   {
@@ -266,10 +2386,22 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "К155РУ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К155СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К155ТВ1",
     "GottenItems_MakerOfDataSheet": {
       "К155ТВ1": "НПО «Интеграл»"
     }
+  },
+  {
+    "PartNumber": "К155ТВ15",
+    "GottenItems_MakerOfDataSheet": {}
   },
   {
     "PartNumber": "К155ТЛ1",
@@ -280,10 +2412,18 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "К155ТЛ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К155ТМ2",
     "GottenItems_MakerOfDataSheet": {
       "К155ТМ2": "НПО «Интеграл»"
     }
+  },
+  {
+    "PartNumber": "К155ТМ5",
+    "GottenItems_MakerOfDataSheet": {}
   },
   {
     "PartNumber": "К155ТМ7",
@@ -296,7 +2436,387 @@
     }
   },
   {
+    "PartNumber": "К176ИД1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К176ИЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К176ИЕ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К176ИР2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К176КТ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К176ЛЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ВА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ВГ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ВС1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ГГ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИД14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИЕ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИЕ14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИЕ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИЕ16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИЕ17",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИЕ18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИК2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИР12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИР24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ИР35",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛА9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛА12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛА13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛА19",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛР10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531РУ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531РУ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531РУ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531РУ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ТВ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ТВ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ТЛ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К531ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555АГ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555АГ3В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555АГ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555АП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555АП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555АП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555АП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555АП9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555АП10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555АП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555АП13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ВЖ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ГГ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИВ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИВ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИВ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИД3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИД4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИД5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИД6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К555ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИД7А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИД10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИД10В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИД18",
     "GottenItems_MakerOfDataSheet": {}
   },
   {
@@ -316,7 +2836,127 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "К555ИЕ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К555ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИЕ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИЕ12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИЕ13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИЕ14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИЕ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИЕ17",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИЕ18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИЕ19",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИЕ20",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИЕ21",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИМ5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИМ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИМ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИП9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР9В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР10В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР11А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР16",
     "GottenItems_MakerOfDataSheet": {}
   },
   {
@@ -328,11 +2968,111 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "К555ИР24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР25",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР26",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР26В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР27",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР28",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР29",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР30",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР32",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР33",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР34",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР35",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР38",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ИР43",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К555КП2",
     "GottenItems_MakerOfDataSheet": {}
   },
   {
     "PartNumber": "К555КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555КП11А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555КП11Б",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555КП13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555КП14А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555КП20",
     "GottenItems_MakerOfDataSheet": {}
   },
   {
@@ -352,7 +3092,35 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "К555ЛА6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К555ЛА9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛА10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛА11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛА12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛА12В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛА13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛА13В",
     "GottenItems_MakerOfDataSheet": {}
   },
   {
@@ -360,7 +3128,35 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "К555ЛЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛЕ4В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К555ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛИ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛИ3В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛИ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛИ6",
     "GottenItems_MakerOfDataSheet": {}
   },
   {
@@ -372,11 +3168,63 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "К555ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛН2В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К555ЛП5",
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "К555ЛП5В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К555ЛП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛП13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛР4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ЛР13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ПЦ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555РУ12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ТВ6",
     "GottenItems_MakerOfDataSheet": {}
   },
   {
@@ -388,7 +3236,107 @@
     "GottenItems_MakerOfDataSheet": {}
   },
   {
+    "PartNumber": "К555ТЛ2В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "К555ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ТМ2В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ТМ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ТМ8В",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ТМ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К555ТР2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К561ИД1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К561ИЕ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К561ИЕ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К561ИЕ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К561ИЕ16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К561ИР2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К561КП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К561КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К561КТ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К561ЛЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К561ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К561ПУ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К589АП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К589ИК14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "К589ИР12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КА561ИЕ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ155ИД1",
     "GottenItems_MakerOfDataSheet": {}
   },
   {
@@ -398,7 +3346,3083 @@
     }
   },
   {
+    "PartNumber": "КМ155ИЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ155ИЕ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ155ИП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ155ЛА6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ155ЛЕ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
     "PartNumber": "КМ155ЛП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ155ЛП9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ155ТВ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555АГ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555АГ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИВ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИД6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИД10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИД18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИЕ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИЕ17",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИЕ19",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИР10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИР11А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИР15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИР26",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ИР32",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555КП20",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛА9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛА11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛА12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛА13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛИ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛИ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ЛР13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ555ТР2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КМ589АП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КН533ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КН533ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КН533ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ВА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ВГ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ВС1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ГГ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИД14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИЕ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИЕ14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИЕ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИЕ16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИЕ17",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИЕ18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИК2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИР12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ИР24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛА9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛА12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛА13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛА19",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛР10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531РУ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531РУ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531РУ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ТВ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ТВ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ТВ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ТЛ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР531ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР555АГ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР555ИЕ19",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР580ВК28",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР580ВК38",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1530ИП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1530ЛА20",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1530ЛИ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531АП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531АП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИД14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИД22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИЕ18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИМ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИР8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИР40",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИР41",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ИР42",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ЛР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531РУ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531СП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ТВ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ТВ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ТВ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1531ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533АГ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533АП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533АП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533АП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533АП9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533АП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533АП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533АП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533АП17",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИД3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИД4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИД14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИЕ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИЕ5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИЕ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИЕ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИЕ12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИЕ13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИЕ18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИЕ19",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР26",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР27",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР29",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР30",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР32",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР33",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР34",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР35",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР37",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ИР38",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533КП11А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533КП13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533КП14А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛА6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛА8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛА9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛА10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛА21",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛА22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛА23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛИ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛИ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛИ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛЛ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛН7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛН8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛР4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ЛР13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ТВ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ТВ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ТВ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ТВ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ТМ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1533ТР2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554АП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554АП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554АП9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554АП24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554АП25",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554АП26",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИД14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИЕ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИЕ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИЕ16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИЕ17",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИЕ18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИМ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИР8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИР10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИР24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИР29",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИР33",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИР35",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИР37",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИР40",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИР41",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ИР46",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛИ5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛИ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛИ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ЛП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ТВ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1554ТР2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1561ГГ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1561ИЕ20",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1561КП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1561КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1561КП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1561КТ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1561ЛЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1561ПР1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1561ПУ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564АП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ИВ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ИД4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ИЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ИЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ИЕ19",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ИП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ИР8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ИР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564КП13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ЛЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ЛЕ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ТМ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1564ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594АП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594АП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594АП9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594АП24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594АП25",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594АП26",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИД14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИЕ18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИМ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИР8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИР24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИР29",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИР33",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИР35",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИР37",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИР40",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИР41",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ИР46",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ЛЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ЛИ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ЛИ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ТВ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ТЛ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КР1594ТР2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КС531ИК2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КС531ЛА12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КС531ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КС555ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КС555ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КС555ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1531ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1531ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1531ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1531ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1531ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1531ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1531ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1531ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1531ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1531ТВ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1531ТВ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1531ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1531ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533АГ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533АП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533АП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533АП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533АП9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533АП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533АП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533АП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533АП17",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИД3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИД4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИД14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИЕ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИЕ5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИЕ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИЕ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИЕ12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИЕ13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИЕ18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИЕ19",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР26",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР27",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР29",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР30",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР32",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР33",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР34",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР35",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР37",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ИР38",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533КП13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛА8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛА9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛА10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛА21",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛА22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛА23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛИ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛИ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛИ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛЛ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛН7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛН8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛР4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ЛР13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533СП1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ТВ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ТВ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ТВ11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ТВ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ТМ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1533ТР2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554АП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554АП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554АП9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554АП24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ИР35",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ИР40",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ИР41",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ЛИ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ЛП8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ТВ15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1554ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1561КТ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594АП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594АП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594АП9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594АП24",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594АП25",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594АП26",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ИД14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ИЕ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ИЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ИЕ18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ИР8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ИР22",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ИР33",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ИР37",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ИР40",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ИР41",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594КП12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594КП16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594КП18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ЛИ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ТЛ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "КФ1594ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М133ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М530КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М530ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М530ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М530ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М530ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М530ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М530ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М530ЛР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М530ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М530ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533АГ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ИВ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ИД4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ИП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ИП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ИР11А",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛА9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛА12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛИ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛИ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛР4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ТМ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "М533ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н133ИР13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н133ЛП9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н133ТВ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ГГ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ИД14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ИЕ16",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ИЕ17",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530КП2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530КП11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530КП14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ЛА9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ЛП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ТВ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ТВ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н530ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533АГ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533АГ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533АП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533АП4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533АП5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533АП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИД4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИД5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИД10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИД18",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИЕ10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИЕ19",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИМ5",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИМ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИП3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИП6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИР8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИР9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИР10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИР15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИР23",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ИР26",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533КП15",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛА1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛА2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛА3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛА4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛА9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛА10",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛА12",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛА13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛЕ4",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛИ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛИ3",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛИ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛЛ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛР11",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ЛР13",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ТВ6",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ТЛ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ТМ9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Н533ТР2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Р531ИД7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Р531ИД14",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Р531КП7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Р531ЛА9",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Р531ЛЕ1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Р531ЛЕ7",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Р531ЛН1",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Р531ЛН2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Р531ТМ2",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Р531ТМ8",
+    "GottenItems_MakerOfDataSheet": {}
+  },
+  {
+    "PartNumber": "Р531ТМ9",
     "GottenItems_MakerOfDataSheet": {}
   }
 ]

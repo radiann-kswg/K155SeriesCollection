@@ -15,8 +15,15 @@ PLAN_RARITIES = {
     "wishlist_legendary_nerd": {"LegendaryNerd(LU)"},
 }
 RARITIES = set().union(*PLAN_RARITIES.values())
-PART_RE = re.compile(r"К[А-ЯЁ]*(?:1[0-9]*|555)[А-ЯЁ]+[0-9]+[А-ЯЁ0-9]*")
-LATIN_RE = re.compile(r"K[A-Z]*(?:1[0-9]*|555)[A-Z]+[0-9]+[A-Z0-9]*")
+# 資料で確認した数字始まりと接頭辞のみ許可。数字だけの別系列は含めない。
+PART_RE = re.compile(
+    r"(?:К[А-ЯЁ]*(?:1[0-9]*|531|533|555|561|580|589)|"
+    r"И?(?:130|133|530|533|564|589|1526|153[013]|1554|1564|1594)|[НМ](?:133|530|533)|Р531)"
+    r"[А-ЯЁ]+[0-9]+[А-ЯЁ0-9]*")
+LATIN_RE = re.compile(
+    r"(?:K[A-Z]*(?:1[0-9]*|531|533|555|561|580|589)|"
+    r"I?(?:130|133|530|533|564|589|1526|153[013]|1554|1564|1594)|[NM](?:133|530|533)|R531)"
+    r"[A-Z]+[0-9]+[A-Z0-9]*")
 LEGACY_RE = re.compile(r"K1x[0-9A-Z]+")
 SEVEN_RE = re.compile(r"74x[0-9]+[A-Z]*")
 
@@ -34,7 +41,7 @@ def crossref(items, seven):
             if not isinstance(number, str):
                 errors.append("互換番号の型を確認")
                 continue
-            if not number.startswith(("К", "K")):
+            if not (re.search("[А-ЯЁ]", number) or number.startswith("K") or LATIN_RE.fullmatch(number)):
                 continue
             pair = (number, row["PartNumber"])
             if pair in actual:

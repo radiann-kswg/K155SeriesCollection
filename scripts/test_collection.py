@@ -18,7 +18,8 @@ class CollectionTest(unittest.TestCase):
 
         self.verified = dict(self.items[0], Verified=True, isDIP=True, Pins=14, Units=1,
                              Category="01_example", Description="Example", Description_JP="例")
-        self.source = dict(self.sources[self.verified["PartNumber"]][0], ReferenceOnly=False,
+        self.source = dict(ExactPartNumber=self.verified["PartNumber"], ReferenceOnly=False,
+                           Url="https://example.org/test.pdf", AccessedOn="2026-12-30", Sha256="0" * 64,
                            Manufacturer="EXAMPLE", Package="DIP-14", DocumentId="EXAMPLE", Revision="A",
                            ReadingGuide={"Note": "例", "Pages": {"端子": 1}, "Confidence": 90})
 
@@ -58,9 +59,10 @@ class CollectionTest(unittest.TestCase):
     def test_rarity_display(self):
         for value, label in [(None, "Unknown(-)"), ("", "未判定")]:
             item = dict(self.items[0], Verified=False, Rarity=value)
+            pn = item["PartNumber"]
             files = dict(outputs([item], {}))
             self.assertIn(f"| {label} |", files[Path("usage/index.md")])
-            self.assertIn(f"**{label}**", files[Path("usage/parts/К1ЛР551/К1ЛР551.md")])
+            self.assertIn(f"**{label}**", files[Path(f"usage/parts/{pn}/{pn}.md")])
             self.assertEqual(json.loads(files[Path("overview/categories/_unverified.json")]), [item])
 
     def test_rarity_evidence(self):
@@ -115,7 +117,7 @@ class CollectionTest(unittest.TestCase):
             validate([dict(item, Verified=True)], [])
 
     def test_sources(self):
-        pn = next(iter(self.sources))
+        pn = next(p for p, refs in self.sources.items() if "Sha256" in refs[0])
         record = {"PartNumber": pn, "Sources": self.sources[pn]}
         with self.assertRaises(ValueError):
             validate(self.items, [record, record])
@@ -197,12 +199,13 @@ class CollectionTest(unittest.TestCase):
             base = Path(tmp)
             self.assertTrue(sync(base, self.items, self.sources))
             self.assertFalse(sync(base, self.items, self.sources, apply=True))
-            note = base / "usage/parts/К1ЛР551/notes.md"
+            pn = self.items[0]["PartNumber"]
+            note = base / f"usage/parts/{pn}/notes.md"
             note.write_text("note", encoding="utf-8")
             self.assertFalse(sync(base, self.items, self.sources, apply=True))
             self.assertEqual("note", note.read_text(encoding="utf-8"))
             self.assertTrue(sync(base, self.items[1:], self.sources, apply=True))
-            self.assertTrue((base / "usage/parts/К1ЛР551/К1ЛР551.md").exists())
+            self.assertTrue((base / f"usage/parts/{pn}/{pn}.md").exists())
 
     def test_links(self):
         for folder in ("usage", "docs", "getstarting.example", "work-in-progress", "."):
