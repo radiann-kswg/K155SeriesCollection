@@ -74,6 +74,7 @@ git submodule update --init
 - `Format: "HTML"` は参考資料に限定し、表題・URL・参照日・該当型番を記録します。資料の検査では書式だけを確認し、PDF 収集数から除きます。PDF の照合には SHA-256 を使います。
 - `Verified` はメーカー資料で分類、日英の説明、回路数とピン数を確認したときに true とします。[出典](datasheets/K1_sources.json)の `ReferenceOnly: true` は照合の手がかりです。参考資料のハッシュ一致だけでは確認済みにしません。
 - `isDIP` は DIP がある場合 true、類似外形のみなら null、どちらも存在しない場合 false、未確認なら省略します。`Rarity` は[査定手順](docs/rarity.md)を参照してください。`FakeCaution` の省略と null は未判定です。
+- レア度の更新時は、マスターと[型番別の根拠](docs/rarity.md#型番別の根拠)を揃えます。経路が「海外」の行には、再生成時に一覧で ※、型番ページで日本向け小口販売が未確認である旨を表示します。※ は `Rarity` の値に含めません。
 
 </details>
 

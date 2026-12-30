@@ -133,12 +133,20 @@ def source_lines(source):
     yield ""
 
 
+def provisional_parts():
+    """査定表の経路が「海外」の型番は日本向け販売条件が未確認。"""
+    table = read(ROOT / "docs/rarity.md")
+    return set(re.findall(r"^\| (К\w+) \| [^|]+ \| 海外 \|", table, re.MULTILINE))
+
+
 def outputs(items, sources):
+    provisional = provisional_parts()
     groups = defaultdict(list)
     status = []
     usage = ["# キリル型番のロジック IC 一覧", "",
              "[収録範囲](../README.md) · [照合手順](checklist.md) · [レア度の根拠](../docs/rarity.md)", "",
              "機能は比較用の概略です。資料照合未完の型番は、端子・定格・置換可否を個別に確認してください。", "",
+             "※ は日本向け小口販売が未確認の暫定評価です。略号に + がなくても生産継続を保証しません。", "",
              "| キリル型番 | ラテン表記 | 機能の目安 | 74 系の対応 | 別表記・旧管理番号 | 資料照合 | レア度 |", "|---|---|---|---|---|---|---|"]
     for item in items:
         pn = item["PartNumber"]
@@ -156,8 +164,11 @@ def outputs(items, sources):
         numbers = item.get("CompatiblePartNumbers", [])
         related = "、".join(f"[{n}](checklist.md#{n})" for n in numbers) or "—"
         comparison = "、".join(f"[{n}](../../checklist.md#{n})" for n in numbers) or "—"
-        usage.append(f"| [{pn}](parts/{pn}/{pn}.md) | {latin} | {desc} | {related} | {aliases} | {verification} | {rarity} |")
-        page = [f"# {pn}　{latin}", "", f"レア度 **{rarity}** · [全型番](../../index.md) · "
+        tentative = pn in provisional and bool(item["Rarity"])
+        label = f"{rarity} ※" if tentative else rarity
+        note = "（暫定・日本向け小口販売は未確認）" if tentative else ""
+        usage.append(f"| [{pn}](parts/{pn}/{pn}.md) | {latin} | {desc} | {related} | {aliases} | {verification} | {label} |")
+        page = [f"# {pn}　{latin}", "", f"レア度 **{rarity}**{note} · [全型番](../../index.md) · "
                 f"[分類別 JSON](../../../overview/categories/{category}.json) · "
                 "[照合手順](../../checklist.md) · [レア度の根拠](../../../docs/rarity.md)", "",
                 f"- 別表記・旧管理番号　{aliases}", f"- 74 系の対応　{comparison}",

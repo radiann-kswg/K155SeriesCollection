@@ -69,12 +69,20 @@ class CollectionTest(unittest.TestCase):
         for item in self.items:
             pn = item["PartNumber"]
             rating = item["Rarity"]
-            if rating:
-                rows = [line for line in evidence if line.startswith(f"| {pn} |")]
-                self.assertEqual(len(rows), 1, pn)
-                self.assertIn(f"| {rating} |", rows[0])
-                self.assertIn(f"| {rating} |", next(line for line in index if f"[{pn}]" in line))
-                self.assertIn(f"**{rating}**", (ROOT / f"usage/parts/{pn}/{pn}.md").read_text(encoding="utf-8"))
+            label = "Unknown(-)" if rating is None else rating or "未判定"
+            rows = [line for line in evidence if line.startswith(f"| {pn} |")]
+            self.assertEqual(len(rows), 1, pn)
+            _, grade, route, _, reason = rows[0].strip("|").split(" | ")
+            self.assertEqual(grade, label, pn)
+            self.assertTrue(reason.strip(), pn)
+            self.assertIn(route, {"国内", "日本向け", "海外", "保留"}, pn)
+            self.assertEqual(route == "保留", not rating, pn)
+            tentative = route == "海外"
+            entry = next(line for line in index if f"[{pn}]" in line)
+            self.assertTrue(entry.endswith(f"| {label}{' ※' if tentative else ''} |"), pn)
+            page = (ROOT / f"usage/parts/{pn}/{pn}.md").read_text(encoding="utf-8")
+            self.assertIn(f"**{label}**", page)
+            self.assertEqual("暫定・日本向け小口販売は未確認" in page, tentative, pn)
 
     def test_verified_package(self):
         item = self.verified
