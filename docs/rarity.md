@@ -6,7 +6,11 @@
 
 実型番・刻印メーカーごとの `SubRarity` と根拠は[非公開の台帳](../getstarting.example/README.md)で管理します。汎用評価を確定するときは調査日、資料、流通根拠と判定理由を作業記録に残します。
 
-全1,591件のうち **Rare 404件（暫定357件）、SuperRare 1件、ManiacRare(SSR) 1件、未判定1,185件** です。判定表の「海外」は日本向けの少量販売を確認できていない暫定評価です。
+全1,591件のうち **Rare 421件（暫定374件）、SuperRare 1件、ManiacRare(SSR) 1件、未判定1,168件** です。判定表の「海外」は日本向けの少量販売を確認できていない暫定評価です。
+
+## 2027-01-01 の追記（JST）
+
+[今回の照合](../work-in-progress/2027-01-01_rarity-next.md)で、未判定のうち17件を暫定 Rare としました。12/31 の一次照合で原綴り・DIP 外形・正の数量表示がそろった型番で、1/1 に販売ページと外形の資料を取り直して確かめています。追加分は全件暫定です。КР1533КП2 は販売ページを取り直せず保留のままです。下表の「1/1」は2027-01-01 JSTの追記です。
 
 ## 2026-12-31 の再査定（JST）
 
@@ -637,7 +641,7 @@
 | И533ИД5 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | И1533КП15 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | К131ЛА1 | Rare | 海外 | [Bereka 8402](https://bereka-radio.com.ua/index.php?path=12000_97927&route=product%2Fcategory) DIP-14、58個・4.00 UAH | 海外専門店で販売。照合先 [Метр](https://www.metr-sm.ru/microsxotech/)・[Kemradio](https://kemradio.ru/K131LA1_50019t.html) |
-| К131ЛА2 | 未判定 | 保留 | [Bereka](https://bereka-radio.com.ua/index.php?path=12000_97927&route=product%2Fcategory) | 外形の裏付けが販売1店に限られる |
+| К131ЛА2 | Rare | 海外 | [Bereka #8405](https://bereka-radio.com.ua/index.php?path=12000_97927&route=product%2Fcategory)・[Chip Center](https://chip-center.ru/product/k131la2-mikroshema-dip14-rossiya/) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。Bereka 40個 DIP-14 ／ Chip Center は DIP-14 の表記だけを採用 |
 | К131ЛА3 | Rare | 海外 | [Bereka 8404](https://bereka-radio.com.ua/index.php?path=12000_97927&route=product%2Fcategory) DIP-14、5個・4.00 UAH | 海外専門店で販売。照合先 [Kemradio](https://kemradio.ru/K131LA3_50020t.html) |
 | К131ЛА4 | Rare | 海外 | [Bereka #8406](https://bereka-radio.com.ua/index.php?path=12000_97927&route=product%2Fcategory)・[Элемент](https://element-chel.ru/catalog/group871/product29266)・[iElectronic](https://www.ielectronic.ru/katalog/product/view/29/2478.html) | 12/31　価格・個数・DIP表示を同一店舗で照合。Bereka 13個 4.00 UAH DIP-14 ／ iElectronic 在庫表示・数量なし 25 ₽ DIP14 |
 | К131ЛА6 | Rare | 海外 | [Bereka 8407](https://bereka-radio.com.ua/index.php?path=12000_97927&route=product%2Fcategory) DIP-14、7個・4.00 UAH | 海外専門店で販売。照合先 [Kemradio](https://kemradio.ru/K131LA6_50021t.html) |
@@ -794,8 +798,8 @@
 | К555ИП7 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | К555ИП8 | Rare | 海外 | [Bereka 6434](https://bereka-radio.com.ua/index.php?path=12000_12025&route=product%2Fcategory) DIP-16、356個・10.00 UAH | 海外専門店で販売。照合先 [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100023055)・[外形資料](https://www.inp.nsk.su/~kozak/adv/advh15.htm) |
 | К555ИП9 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
-| К555ИР8 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
-| К555ИР9 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
+| К555ИР8 | Rare | 海外 | [dalkon.ru](https://dalkon.ru/tovary-bez-kategorii/mikroshemy-otechestvennye/mikroshema-k555ir8/)・[Kozak 201.14-8](https://www.inp.nsk.su/~kozak/adv/advh15.htm) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。dalkon.ru 12個 DIP-14 ／ 外形表は14端子 |
+| К555ИР9 | Rare | 海外 | [dalkon.ru](https://dalkon.ru/tovary-bez-kategorii/mikroshemy-otechestvennye/mikroshema-k555ir9/)・[Kozak 238.16-2](https://www.inp.nsk.su/~kozak/adv/advh15.htm) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。dalkon.ru 6個 DIP-16 ／ 外形表は16端子 |
 | К555ИР9В | 未判定 | 保留 | [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100023057) | 外形または価格を未確認 |
 | К555ИР10 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | К555ИР10В | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
@@ -890,11 +894,11 @@
 | КМ555АГ3 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555АГ4 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555ИВ1 | Rare | 海外 | [Bereka 13545](https://bereka-radio.com.ua/index.php?path=12000_12025&route=product%2Fcategory) DIP-16、141個・5.00 UAH | 海外専門店で販売。照合先 [Kemradio](https://kemradio.ru/KM555IV1-shifrator_50272t.html) |
-| КМ555ИД6 | 未判定 | 保留 | [Bereka](https://bereka-radio.com.ua/index.php?path=12000_12025&route=product%2Fcategory) | 外形の裏付けが販売1店に限られる |
+| КМ555ИД6 | Rare | 海外 | [Bereka #13582](https://bereka-radio.com.ua/index.php?path=12000_12025&route=product%2Fcategory)・[二次資料](https://gatchina.pw/datasheets/%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D1%81%D1%85%D0%B5%D0%BC%D1%8B/555/555%D0%98%D0%946.pdf#page=1) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。Bereka 9個 DIP-16 ／ 二次資料は 238.16-2・2103.16-2（16端子、版とメーカーは未確定） |
 | КМ555ИД10 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555ИД18 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555ИЕ9 | Rare | 海外 | [Bereka 13582](https://bereka-radio.com.ua/index.php?path=12000_12025&route=product%2Fcategory) DIP-16、6個・8.00 UAH | 海外専門店で販売。照合先 [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100023045) |
-| КМ555ИЕ10 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
+| КМ555ИЕ10 | Rare | 海外 | [dalkon.ru](https://dalkon.ru/tovary-bez-kategorii/mikroshemy-otechestvennye/mikroshema-km555ie10/)・[tec.org.ru](https://tec.org.ru/board/is_standartnoj_logiki_k155_k555_k531/k555ie10/307-1-0-5357) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。dalkon.ru 7個 DIP-16 ／ tec.org.ru は DIP-16・CDIP-16 の表記 |
 | КМ555ИЕ17 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555ИЕ19 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555ИП6 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
@@ -902,7 +906,7 @@
 | КМ555ИР9 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555ИР10 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555ИР11А | 未判定 | 保留 | [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100023058) | 外形または価格を未確認 |
-| КМ555ИР15 | 未判定 | 保留 | [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100023059) | 外形の裏付けが販売1店に限られる |
+| КМ555ИР15 | Rare | 海外 | [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100023059)・[二次資料](https://storage.ua.prom.st/1510499_k555ir15.pdf#page=1) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。Митино С-10 117個 CDIP16 ／ 二次資料は 238.16-1・201.16-4・2103.16-6（16端子） |
 | КМ555ИР26 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555ИР32 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555КП15 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
@@ -912,11 +916,11 @@
 | КМ555ЛА2 | Rare | 海外 | [Bereka #13586](https://bereka-radio.com.ua/index.php?path=12000_12025&route=product%2Fcategory)・[Элемент](https://element-chel.ru/catalog/group871/product32854) | 12/31　価格・個数・DIP表示を同一店舗で照合。Bereka 103個 8.00 UAH DIP-14 |
 | КМ555ЛА3 | Rare | 海外 | [Bereka 13587](https://bereka-radio.com.ua/index.php?path=12000_12025&route=product%2Fcategory) DIP-14、137個・8.00 UAH | 海外専門店で販売。照合先 [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100030880) |
 | КМ555ЛА9 | Rare | 海外 | [Bereka #13588](https://bereka-radio.com.ua/index.php?path=12000_12025&route=product%2Fcategory)・[Элемент](https://element-chel.ru/catalog/group871/product32863) | 12/31　価格・個数・DIP表示を同一店舗で照合。Bereka 195個 8.00 UAH DIP-14 |
-| КМ555ЛА11 | 未判定 | 保留 | [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100033020) | 外形の裏付けが販売1店に限られる |
+| КМ555ЛА11 | Rare | 海外 | [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100033020)・[二次資料](https://storage.ua.prom.st/1508676_k555la11.pdf#page=1) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。Митино С-10 100個 CDIP14 ／ 二次資料は 201.14-1・201.14-8・2102.14-2（14端子。端子の説明文に誤記があり、図と外形の記載だけを採用） |
 | КМ555ЛА12 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555ЛА13 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555ЛЕ4 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
-| КМ555ЛИ1 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
+| КМ555ЛИ1 | Rare | 海外 | [dalkon.ru](https://dalkon.ru/tovary-bez-kategorii/mikroshemy-otechestvennye/mikroshema-km555li1/)・[tec.org.ru](https://tec.org.ru/board/is_standartnoj_logiki_k155_k555_k531/km555li1/307-1-0-5185) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。dalkon.ru 15個 DIP-14 ／ tec.org.ru は DIP-14 の表記 |
 | КМ555ЛИ3 | 未判定 | 保留 | [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100023090) | 外形または価格を未確認 |
 | КМ555ЛИ4 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555ЛИ6 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
@@ -924,10 +928,10 @@
 | КМ555ЛН2 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555ЛП5 | 未判定 | 保留 | [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100023098) | 外形または価格を未確認 |
 | КМ555ЛП12 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
-| КМ555ЛР13 | 未判定 | 保留 | [Bereka](https://bereka-radio.com.ua/index.php?path=12000_12025&route=product%2Fcategory) | 外形の裏付けが販売1店に限られる |
+| КМ555ЛР13 | Rare | 海外 | [Bereka #13512](https://bereka-radio.com.ua/index.php?path=12000_12025&route=product%2Fcategory)・[二次資料](https://storage.ua.prom.st/1510295_k555lr13.pdf#page=1) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。Bereka 70個 DIP-14 ／ 二次資料は 201.14-1・201.14-8・2102.14-2（14端子） |
 | КМ555ТЛ2 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
-| КМ555ТМ2 | 未判定 | 保留 | [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100023108) | 外形または価格を未確認 |
-| КМ555ТМ8 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
+| КМ555ТМ2 | Rare | 海外 | [dalkon.ru](https://dalkon.ru/tovary-bez-kategorii/mikroshemy-otechestvennye/mikroshema-km555tm2/)・[Орион](https://orion43.ru/4280-mikroshema-km555tm2-cdip-14-sn74ls74) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。dalkon.ru 2個 DIP-14 ／ Орион は CDIP-14 の表記だけを採用 |
+| КМ555ТМ8 | Rare | 海外 | [dalkon.ru](https://dalkon.ru/tovary-bez-kategorii/mikroshemy-otechestvennye/mikroshema-km555tm8/)・[Kozak 238.16-2](https://www.inp.nsk.su/~kozak/adv/advh15.htm) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。dalkon.ru 11個 DIP-16 ／ 外形表は К555ТМ8 の行で16端子 |
 | КМ555ТМ9 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ555ТР2 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КМ589АП16 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
@@ -1081,7 +1085,7 @@
 | КР1533ИЕ12 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КР1533ИЕ13 | Rare | 海外 | [Kozak 238.16-1](https://www.inp.nsk.su/~kozak/adv/advh19.htm)・[Элемент](https://element-chel.ru/catalog/group871/product29643)・[iElectronic](https://www.ielectronic.ru/katalog/product/view/29/4320.html) | 12/31　数量・価格と別店のDIP表示を原綴りで照合。Элемент 69個 78,00 ₽ ／ iElectronic 在庫表示・数量なし 80 ₽ DIP16 |
 | КР1533ИЕ18 | Rare | 海外 | [Kozak 238.16-1](https://www.inp.nsk.su/~kozak/adv/advh19.htm)・[Ай-Пи Электрон](https://www.ipelectron.ru/katalog/elektronnye_komponenty/integralnye_skhemy/integralnye_logicheskie_skhemy/standartnaya_tsifrovaya_logika/seriya_1533/kr1533ie18_dip16_mikroskhema/)・[Kemradio](https://kemradio.ru/KR1533IE18_50078t.html)・[Элемент](https://element-chel.ru/catalog/group871/product29645)・[iElectronic](https://www.ielectronic.ru/katalog/product/view/29/4321.html) | 12/31　価格・個数・DIP表示を同一店舗で照合。Ай-Пи Электрон 103個 40 ₽ DIP16 ／ iElectronic 在庫表示・数量なし 100 ₽ DIP16 |
-| КР1533ИЕ19 | 未判定 | 保留 | [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100022334) | 端子数の記載が不一致 |
+| КР1533ИЕ19 | Rare | 海外 | [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100022334)・[ИНТЕГРАЛ 2026年版カタログ](https://integral.by/upload/iblock/e95/tggexcmdh3zu2zv45x0onrg7ats427y3/Catalog_2026.pdf#page=111) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。Митино С-10 363個 DIP14 ／ メーカーのカタログは 2102Ю.14-В（14端子）。16端子とする外形表は採らない |
 | КР1533ИП3 | Rare | 海外 | [Bereka 8508](https://bereka-radio.com.ua/index.php?path=12000_12013&route=product%2Fcategory) DIP-24、15個・22.00 UAH | 海外専門店で販売。照合先 [外形資料](https://www.inp.nsk.su/~kozak/adv/advh19.htm) |
 | КР1533ИП4 | Rare | 海外 | [Kozak 238.16-1](https://www.inp.nsk.su/~kozak/adv/advh19.htm)・[Ай-Пи Электрон](https://www.ipelectron.ru/katalog/elektronnye_komponenty/integralnye_skhemy/integralnye_logicheskie_skhemy/standartnaya_tsifrovaya_logika/seriya_1533/kr1533ip4_mikroskhema/)・[Элемент](https://element-chel.ru/catalog/group871/product29665)・[iElectronic](https://www.ielectronic.ru/katalog/product/view/29/4324.html) | 12/31　数量・価格と別店のDIP表示を原綴りで照合。Ай-Пи Электрон 49個 68.52 ₽ ／ iElectronic 在庫表示・数量なし 100 ₽ DIP16 |
 | КР1533ИП5 | Rare | 海外 | [Kozak 201.14-1](https://www.inp.nsk.su/~kozak/adv/advh19.htm)・[Элемент](https://element-chel.ru/catalog/group871/product29667)・[iElectronic](https://www.ielectronic.ru/katalog/product/view/29/4325.html) | 12/31　数量・価格と別店のDIP表示を原綴りで照合。Элемент 70個 50,00 ₽ ／ iElectronic 在庫表示・数量なし 80 ₽ DIP14 |
@@ -1125,9 +1129,9 @@
 | КР1533ЛА8 | Rare | 海外 | [Митино С-10 100022365](https://s-10mitino.ru/s-10/position/?pos=100022365) DIP-14、452個・115.00р. | 海外専門店で販売。照合先 [Kemradio](https://kemradio.ru/KR1533LA8_50089t.html)・[外形資料](https://www.inp.nsk.su/~kozak/adv/advh19.htm) |
 | КР1533ЛА9 | Rare | 海外 | [Kozak 201.14-1](https://www.inp.nsk.su/~kozak/adv/advh19.htm)・[Ай-Пи Электрон](https://www.ipelectron.ru/katalog/elektronnye_komponenty/integralnye_skhemy/integralnye_logicheskie_skhemy/standartnaya_tsifrovaya_logika/seriya_1533/kr1533la9_dip14_mikroskhema/)・[Bereka #8532](https://bereka-radio.com.ua/index.php?path=12000_12013&route=product%2Fcategory)・[Элемент](https://element-chel.ru/catalog/group871/product29743)・[iElectronic](https://www.ielectronic.ru/katalog/product/view/29/4361.html) | 12/31　価格・個数・DIP表示を同一店舗で照合。Ай-Пи Электрон 94個 40 ₽ DIP14 ／ iElectronic 在庫表示・数量なし 80 ₽ DIP14 |
 | КР1533ЛА10 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
-| КР1533ЛА21 | 未判定 | 保留 | [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100022366) | 外形または価格を未確認 |
-| КР1533ЛА22 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
-| КР1533ЛА23 | 未判定 | 保留 | [Kemradio](https://kemradio.ru/KR1533LA23_50087t.html) | 外形または価格を未確認 |
+| КР1533ЛА21 | Rare | 海外 | [raztorg.ru](https://raztorg.ru/magazin/product/kr1533la21)・[ИНТЕГРАЛ 2026年版カタログ](https://integral.by/upload/iblock/e95/tggexcmdh3zu2zv45x0onrg7ats427y3/Catalog_2026.pdf#page=113) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。raztorg.ru 35個 DIP-14 ／ メーカーのカタログは 2102Ю.14-В（14端子） |
+| КР1533ЛА22 | Rare | 海外 | [dalkon.ru](https://dalkon.ru/tovary-bez-kategorii/mikroshemy-otechestvennye/mikroshema-kr1533la22/)・[ИНТЕГРАЛ 2026年版カタログ](https://integral.by/upload/iblock/e95/tggexcmdh3zu2zv45x0onrg7ats427y3/Catalog_2026.pdf#page=113) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。dalkon.ru 30個 DIP-14 ／ メーカーのカタログは 2102Ю.14-В（14端子） |
+| КР1533ЛА23 | Rare | 海外 | [dalkon.ru](https://dalkon.ru/tovary-bez-kategorii/mikroshemy-otechestvennye/mikroshema-kr1533la23/)・[ИНТЕГРАЛ 2026年版カタログ](https://integral.by/upload/iblock/e95/tggexcmdh3zu2zv45x0onrg7ats427y3/Catalog_2026.pdf#page=113) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。dalkon.ru 3個 DIP-14 ／ メーカーのカタログは 2102Ю.14-В（14端子） |
 | КР1533ЛЕ1 | Rare | 海外 | [Митино С-10 100035463](https://s-10mitino.ru/s-10/position/?pos=100035463) DIP-14、22個・170.00р. | 海外専門店で販売。照合先 [Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100035462)・[Митино С-10](https://s-10mitino.ru/s-10/position/?pos=100031416)・[Метр](https://www.metr-sm.ru/microsxotech/)・[Kemradio](https://kemradio.ru/KR1533LE1_50090t.html)・[外形資料](https://www.inp.nsk.su/~kozak/adv/advh19.htm) |
 | КР1533ЛЕ4 | Rare | 海外 | [Митино С-10 100022369](https://s-10mitino.ru/s-10/position/?pos=100022369) DIP-14、138個・170.00р. | 海外専門店で販売。照合先 [外形資料](https://www.inp.nsk.su/~kozak/adv/advh19.htm) |
 | КР1533ЛЕ10 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
@@ -1204,9 +1208,9 @@
 | КР1554ЛА1 | Rare | 海外 | [Kozak 2102.14-1](https://www.inp.nsk.su/~kozak/adv/advh23.htm)・[Элемент](https://element-chel.ru/catalog/group871/product29835)・[iElectronic](https://www.ielectronic.ru/katalog/product/view/29/4449.html) | 12/31　数量・価格と別店のDIP表示を原綴りで照合。Элемент 13個 30,00 ₽ ／ iElectronic 在庫表示・数量なし 54 ₽ DIP14 |
 | КР1554ЛА3 | Rare | 海外 | [Kozak 2102.14-1](https://www.inp.nsk.su/~kozak/adv/advh23.htm)・[Элемент](https://element-chel.ru/catalog/group871/product29837)・[iElectronic](https://www.ielectronic.ru/katalog/product/view/29/4450.html) | 12/31　数量・価格と別店のDIP表示を原綴りで照合。Элемент 204個 42,00 ₽ ／ iElectronic 在庫表示・数量なし 54 ₽ DIP14 |
 | КР1554ЛА4 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
-| КР1554ЛЕ1 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
+| КР1554ЛЕ1 | Rare | 海外 | [dalkon.ru](https://dalkon.ru/tovary-bez-kategorii/mikroshemy-otechestvennye/mikroshema-kr1554le1/)・[Kozak 2102.14-1](https://www.inp.nsk.su/~kozak/adv/advh23.htm) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。dalkon.ru 17個 DIP-14 ／ 外形表は14端子 |
 | КР1554ЛЕ4 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
-| КР1554ЛИ1 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
+| КР1554ЛИ1 | Rare | 海外 | [dalkon.ru](https://dalkon.ru/tovary-bez-kategorii/mikroshemy-otechestvennye/mikroshema-kr1554li1/)・[Kozak 2102.14-1](https://www.inp.nsk.su/~kozak/adv/advh23.htm) | 1/1　原綴り・数量・DIP表示を販売ページで再照合。dalkon.ru 18個 DIP-14 ／ 外形表は14端子 |
 | КР1554ЛИ3 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КР1554ЛИ5 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
 | КР1554ЛИ6 | 未判定 | 保留 | — | 対照資料のみ。小口流通は未調査 |
