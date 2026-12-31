@@ -136,7 +136,7 @@ def source_lines(source):
 def provisional_parts():
     """査定表の経路が「海外」の型番は日本向け販売条件が未確認。"""
     table = read(ROOT / "docs/rarity.md")
-    return set(re.findall(r"^\| (К\w+) \| [^|]+ \| 海外 \|", table, re.MULTILINE))
+    return set(re.findall(r"^\| (\w+) \| [^|\n]+ \| 海外 \|", table, re.MULTILINE))
 
 
 def outputs(items, sources):
