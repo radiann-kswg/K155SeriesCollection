@@ -77,6 +77,7 @@ class CollectionTest(unittest.TestCase):
             _, grade, route, _, reason = rows[0].strip("|").split(" | ")
             self.assertEqual(grade, label, pn)
             self.assertTrue(reason.strip(), pn)
+            self.assertNotRegex(rows[0], r"\d\s*(?:₽|UAH|р\.|руб|грн|Kč|円|USD|EUR|[$€¥])", pn)  # 表示価格は載せない
             self.assertIn(route, {"国内", "日本向け", "海外", "保留"}, pn)
             self.assertEqual(route == "保留", not rating, pn)
             tentative = route == "海外"
