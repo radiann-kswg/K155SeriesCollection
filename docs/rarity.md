@@ -1,12 +1,14 @@
 # K1 系のレア度
 
-[共通の査定手順](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/rarity-appraisal.md)と[10区分の列挙定義](../schemas/rarity.enum.json)を使います。作業コピーを並べた場合の正本は `../7400SeriesCollection/docs/rarity-appraisal.md` です。
+世界的にほぼすべての人が入手できる場合は、在庫・価格・相場の制約で評価します。生産停止中または再入荷未定では N+・R+・SR+・UR を使います。一部の個人・法人しか入手できない場合は供給状態を問わず LU、世界的に誰も入手できない廃盤は XU です。根拠不足は保留します。[全件の再査定記録](../work-in-progress/2027-01-01_world-rarity.md)を参照してください。
 
-公開マスターの `Rarity` は K1 の汎用型番での小口入手性です。未判定は空文字、機能不明の場合は null とします。旧刻印と後継表記を調べ、対応する74系品の評価は含めません。
+[共通の査定手順](https://github.com/radiann-kswg/7400SeriesCollection/blob/main/docs/rarity-appraisal.md)と[11区分の列挙定義](../schemas/rarity.enum.json)を使います。作業コピーを並べた場合の正本は `../7400SeriesCollection/docs/rarity-appraisal.md` です。
+
+公開マスターの `Rarity` は K1 の汎用型番での国際的な入手性です。未判定は空文字、機能不明の場合は null とします。旧刻印と後継表記を調べ、対応する74系品の評価は含めません。
 
 実型番・刻印メーカーごとの `SubRarity` と根拠は[非公開の台帳](../getstarting.example/README.md)で管理します。汎用評価を確定するときは調査日、資料、流通根拠と判定理由を作業記録に残します。
 
-全1,591件のうち **Rare 421件（暫定374件）、SuperRare 1件、ManiacRare(SSR) 1件、未判定1,168件** です。判定表の「海外」は日本向けの少量販売を確認できていない暫定評価です。
+1591型番。現行の保存値は未判定 1168件、Rare 421件、SuperRare 1件、ManiacRare(SSR) 1件。以下の日付別の記録は各時点の結果です。
 
 ## 2027-01-01 の追記（JST）
 
