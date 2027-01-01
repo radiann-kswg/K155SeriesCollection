@@ -41,7 +41,7 @@ class CollectionTest(unittest.TestCase):
         bands = [
             {"Commons", "Normal", "Normal+"}, {"Rare"},
             {"SuperRare", "Abolition(R+)", "Maniac(SR+)"},
-            {"ManiacRare(SSR)", "VeryNerd(UR)"}, {"LegendaryNerd(LU)"},
+            {"ManiacRare(SSR)", "VeryNerd(UR)"}, {"LegendaryNerd(LU)", "Archived(XU)"},
         ]
         self.assertEqual(list(PLAN_RARITIES.values()), bands)
         for value in set.union(*bands) | {""}:

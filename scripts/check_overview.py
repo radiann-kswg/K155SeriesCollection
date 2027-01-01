@@ -12,7 +12,7 @@ PLAN_RARITIES = {
     "plan_rare": {"Rare"},
     "plan_maniac": {"SuperRare", "Abolition(R+)", "Maniac(SR+)"},
     "wishlist_very_nerd": {"ManiacRare(SSR)", "VeryNerd(UR)"},
-    "wishlist_legendary_nerd": {"LegendaryNerd(LU)"},
+    "wishlist_legendary_nerd": {"LegendaryNerd(LU)", "Archived(XU)"},
 }
 RARITIES = set().union(*PLAN_RARITIES.values())
 # 資料で確認した数字始まりと接頭辞のみ許可。数字だけの別系列は含めない。
